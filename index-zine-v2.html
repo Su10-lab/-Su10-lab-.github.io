@@ -1,0 +1,3794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shaswat Upadhyay — Class of 2027 science student exploring biology, physics, medicine, and healthcare technology.">
+    <meta name="theme-color" content="#f5f1e6">
+    <meta property="og:title" content="Shaswat Upadhyay | A Little About Me">
+    <meta property="og:description" content="Interactive biology and physics showcase, optical microscope simulator, prism TIR lab, and live ECG oscilloscope by Shaswat Upadhyay.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f5f1e6'/%3E%3Cpath d='M0 44 L64 16 L64 34 L0 60 Z' fill='%23d9261c'/%3E%3Cpath d='M0 54 L64 28 L64 42 L0 64 Z' fill='%23164cb5'/%3E%3Crect x='4' y='4' width='56' height='56' rx='8' fill='none' stroke='%23141311' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23141311' font-family='sans-serif' font-weight='900' font-size='24'%3ESU%3C/text%3E%3C/svg%3E">
+    <title>Shaswat Upadhyay — A Little About Me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ==========================================================================
+           MIXED-MEDIA ZINE COLLAGE THEME — CRIMSON, COBALT, YELLOW TAPE & CREAM PAPER
+           ========================================================================== */
+        :root, body[data-scene="0"] {
+            --paper: #f5f1e6;
+            --card: #fcfaf3;
+            --card-solid: #f7f3e8;
+            --well: #ede7d8;
+            --ink: #141311;
+            --body: #34312c;
+            --muted: #656056;
+            --rule: rgba(20, 19, 17, 0.16);
+            --rule-strong: #141311;
+            --red: #d9261c;
+            --blue: #164cb5;
+            --yellow: #f8cf1d;
+            --tape: rgba(235, 224, 186, 0.86);
+            --accent: #d9261c;
+            --accent-2: #164cb5;
+            --accent-soft: rgba(217, 38, 28, 0.10);
+            --accent-ink: #fcfaf3;
+            --shadow: 5px 6px 0 rgba(20, 19, 17, 0.92);
+        }
+        /* Per-section dynamic zine accent shifts */
+        body[data-scene="1"],
+        body[data-scene="3"],
+        body[data-scene="5"],
+        body[data-scene="7"] {
+            --accent: #164cb5;
+            --accent-2: #d9261c;
+            --accent-soft: rgba(22, 76, 181, 0.10);
+        }
+        body[data-scene="2"],
+        body[data-scene="4"],
+        body[data-scene="6"] {
+            --accent: #d9261c;
+            --accent-2: #164cb5;
+            --accent-soft: rgba(217, 38, 28, 0.10);
+        }
+
+        /* Optional Midnight Zine Ink Mode (Light Cream Paper is default) */
+        body.dark-mode {
+            --paper: #121110;
+            --card: #1b1a18;
+            --card-solid: #1e1d1a;
+            --well: #141311;
+            --ink: #f5f1e6;
+            --body: #cac4b8;
+            --muted: #938d80;
+            --rule: rgba(245, 241, 230, 0.16);
+            --rule-strong: rgba(245, 241, 230, 0.72);
+            --tape: rgba(248, 207, 29, 0.85);
+            --accent: #ef3b30;
+            --accent-2: #3d7cf2;
+            --accent-soft: rgba(239, 59, 48, 0.16);
+            --accent-ink: #fcfaf3;
+            --shadow: 5px 6px 0 rgba(0, 0, 0, 0.88);
+        }
+        body.dark-mode[data-scene="1"],
+        body.dark-mode[data-scene="3"],
+        body.dark-mode[data-scene="5"],
+        body.dark-mode[data-scene="7"] {
+            --accent: #3d7cf2;
+            --accent-2: #ef3b30;
+            --accent-soft: rgba(61, 124, 242, 0.16);
+        }
+
+        :root {
+            --brush: 'Permanent Marker', Impact, 'Arial Black', cursive;
+            --sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', ui-monospace, monospace;
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
+            --uv-x: -500px;
+            --uv-y: -500px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 86px;
+            scrollbar-gutter: stable;
+        }
+        body {
+            background-color: var(--paper);
+            color: var(--ink);
+            font: 400 15px/1.7 var(--sans);
+            overflow-x: hidden;
+            transition: background-color 0.35s ease, color 0.25s ease;
+            -webkit-font-smoothing: antialiased;
+        }
+        body.locked { overflow: hidden; }
+        a { color: inherit; text-decoration: none; }
+        button, input { font: inherit; }
+        ::selection { background: var(--yellow); color: #141311; }
+        :focus-visible { outline: 2.5px solid var(--blue); outline-offset: 2px; }
+
+        /* ==========================================================================
+           ZERO-LAG GPU COMPOSITED PAINT-STROKE BACKGROUND (PRE-DECODED BITMAPS)
+           ========================================================================== */
+        .bg-stage {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+            contain: strict;
+        }
+        .bg-paint-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            /* GPU promote only when actively fading or shown */
+            transform: translateZ(0);
+        }
+        .bg-paint-img.active {
+            opacity: 1;
+            will-change: opacity;
+        }
+        .bg-paint-img.fading {
+            will-change: opacity;
+        }
+        body.dark-mode .bg-paint-img.active {
+            opacity: 0.46;
+        }
+
+        /* Static Warm Paper Speckle Texture (Zero Repaint) */
+        .bg-paper-grain {
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(rgba(20, 19, 17, 0.045) 1px, transparent 1px),
+                radial-gradient(rgba(160, 140, 105, 0.055) 1px, transparent 1px);
+            background-size: 26px 26px, 41px 41px;
+            background-position: 0 0, 13px 17px;
+            pointer-events: none;
+        }
+        body.dark-mode .bg-paper-grain {
+            background-image: radial-gradient(rgba(245, 241, 230, 0.04) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* ==========================================================================
+           ULTRA-LIGHTWEIGHT STAR RAIN CANVAS (PRE-RENDERED SPRITE STAMPS)
+           ========================================================================== */
+        #star-rain-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 260;
+            pointer-events: none;
+            display: none;
+            transform: translateZ(0);
+        }
+
+        /* ==========================================================================
+           OPENING PORTAL — ZERO-JANK GPU TRANSITION + TACTILE PUSH BUTTON
+           ========================================================================== */
+        .portal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 220;
+            background-color: #f5f1e6;
+            display: grid;
+            place-items: center;
+            padding: 28px 20px;
+            text-align: center;
+            overflow: hidden;
+            color: #141311;
+            will-change: opacity, transform;
+            transform: translate3d(0, 0, 0);
+            transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1), transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+            contain: layout paint;
+        }
+        .portal-overlay.unlocked {
+            opacity: 0;
+            transform: translate3d(0, -18px, 0);
+            pointer-events: none;
+        }
+        .portal-brush-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .portal-corner {
+            position: absolute;
+            z-index: 2;
+            font: 700 10.5px var(--mono);
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            background: #fcfaf3;
+            color: #141311;
+            border: 2px solid #141311;
+            padding: 4px 10px;
+            box-shadow: 3px 3px 0 #141311;
+        }
+        .portal-corner.tl { top: 22px; left: 24px; transform: rotate(-2deg); }
+        .portal-corner.tr { top: 22px; right: 24px; transform: rotate(2deg); background: #f8cf1d; }
+        .portal-corner.bl { bottom: 22px; left: 24px; transform: rotate(1.5deg); }
+        .portal-corner.br { bottom: 22px; right: 24px; transform: rotate(-1.5deg); }
+
+        .portal-paper-card {
+            position: relative;
+            z-index: 3;
+            max-width: 520px;
+            width: 100%;
+            background: #fcfaf3;
+            border: 2.5px solid #141311;
+            padding: 44px 32px 38px;
+            box-shadow: 10px 10px 0 #141311;
+            transform: rotate(-0.8deg) translateZ(0);
+        }
+        .portal-paper-card::before,
+        .portal-paper-card::after {
+            content: "";
+            position: absolute;
+            width: 106px;
+            height: 26px;
+            background: #f8cf1d;
+            border: 1.5px solid rgba(20, 19, 17, 0.25);
+            box-shadow: 0 3px 6px rgba(20, 19, 17, 0.16);
+            clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 96% 100%, 4% 96%, 0% 18%);
+            pointer-events: none;
+        }
+        .portal-paper-card::before { top: -14px; left: 26px; transform: rotate(-7deg); }
+        .portal-paper-card::after { bottom: -14px; right: 28px; transform: rotate(-5deg); }
+
+        .portal-eyebrow {
+            display: inline-block;
+            font: 700 11px var(--mono);
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            background: #164cb5;
+            color: #fcfaf3;
+            padding: 4px 12px;
+            margin-bottom: 18px;
+            transform: rotate(-1.5deg);
+        }
+        .portal-headline {
+            font: 400 clamp(32px, 5.4vw, 48px)/1.08 var(--brush);
+            color: #141311;
+            margin-bottom: 30px;
+            letter-spacing: 0.01em;
+        }
+        .portal-headline em {
+            font-style: normal;
+            color: #d9261c;
+            display: inline-block;
+            transform: rotate(-1.2deg);
+        }
+
+        /* Tactile Push Button with Atomic Orbital Emblem */
+        .shutter-assembly {
+            position: relative;
+            width: 196px;
+            height: 196px;
+            margin: 0 auto;
+            display: grid;
+            place-items: center;
+        }
+        .shutter-dial-svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            animation: slowDialSpin 32s linear infinite;
+            will-change: transform;
+        }
+        @keyframes slowDialSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .shutter-shockwave {
+            position: absolute;
+            width: 132px;
+            height: 132px;
+            border-radius: 50%;
+            border: 3px solid #d9261c;
+            opacity: 0;
+            pointer-events: none;
+            will-change: transform, opacity;
+        }
+        .shutter-assembly.fired .shutter-shockwave {
+            animation: shockwaveExpand 0.56s var(--ease) forwards;
+        }
+        @keyframes shockwaveExpand {
+            0% { transform: scale(1); opacity: 0.95; }
+            100% { transform: scale(2.5); opacity: 0; }
+        }
+        .shutter-well {
+            position: relative;
+            width: 138px;
+            height: 138px;
+            border-radius: 50%;
+            padding: 9px;
+            background: #141311;
+            box-shadow: 6px 6px 0 #164cb5, inset 0 6px 14px rgba(0, 0, 0, 0.7);
+            display: grid;
+            place-items: center;
+        }
+        .portal-push-btn {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 2.5px solid #141311;
+            background: radial-gradient(circle at 32% 24%, #ffe766 0%, #f8cf1d 65%, #e2b108 100%);
+            color: #141311;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            overflow: hidden;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 0 #9c7400, inset 0 2px 3px rgba(255, 255, 255, 0.75);
+            transition: transform 0.12s var(--ease), box-shadow 0.12s var(--ease);
+        }
+        .portal-push-btn:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 0 #9c7400, inset 0 2px 4px rgba(255, 255, 255, 0.9);
+        }
+        .portal-push-btn:active,
+        .portal-push-btn.pressed {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #9c7400, inset 0 3px 6px rgba(20, 19, 17, 0.28);
+        }
+        .push-emblem {
+            display: grid;
+            place-items: center;
+            transition: transform 0.4s var(--ease);
+        }
+        .portal-push-btn:hover .push-emblem { transform: rotate(60deg) scale(1.1); }
+        .push-btn-word {
+            font: 700 12px var(--mono);
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+        .portal-caption {
+            margin-top: 22px;
+            font: 600 11.5px var(--mono);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #656056;
+        }
+
+        /* ==========================================================================
+           STICKY TAPED ZINE MASTHEAD HEADER (CRISP OPAQUE PAPER — ZERO BLUR JANK)
+           ========================================================================== */
+        #scroll-bar {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 4px;
+            background: linear-gradient(90deg, var(--red) 0%, var(--yellow) 50%, var(--blue) 100%);
+            transform: scaleX(0);
+            transform-origin: left;
+            z-index: 120;
+            will-change: transform;
+        }
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 55;
+            background: var(--paper);
+            border-bottom: 2px solid var(--rule-strong);
+            box-shadow: 0 3px 0 rgba(20, 19, 17, 0.07);
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+        .nav-box {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 22px;
+            height: 66px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        .brand {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 5px 12px;
+            background: var(--card);
+            border: 2px solid var(--rule-strong);
+            box-shadow: 3px 3px 0 var(--rule-strong);
+            transform: rotate(-1deg);
+            white-space: nowrap;
+            transition: transform 0.18s var(--ease);
+        }
+        .brand:hover { transform: rotate(0deg) translateY(-1px); }
+        .brand-badge {
+            display: grid;
+            place-items: center;
+            width: 26px; height: 26px;
+            background: var(--red);
+            color: #fcfaf3;
+            font: 700 11px var(--mono);
+            border: 1.5px solid #141311;
+        }
+        .brand-name {
+            font: 700 13px var(--mono);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--ink);
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .nav-link {
+            padding: 5px 10px;
+            background: var(--card);
+            border: 1.5px solid var(--rule-strong);
+            font: 700 11px var(--mono);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--ink);
+            box-shadow: 2px 2px 0 var(--rule-strong);
+            transition: transform 0.15s var(--ease), background-color 0.15s ease, color 0.15s ease;
+        }
+        .nav-link:nth-child(odd) { transform: rotate(-0.8deg); }
+        .nav-link:nth-child(even) { transform: rotate(0.7deg); }
+        .nav-link:hover {
+            transform: rotate(0deg) translateY(-2px);
+            background: var(--yellow);
+            color: #141311;
+        }
+        .nav-link.active {
+            background: var(--yellow);
+            color: #141311;
+            box-shadow: 3px 3px 0 var(--red);
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .scene-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 9px;
+            background: var(--blue);
+            color: #fcfaf3;
+            border: 1.5px solid #141311;
+            font: 700 10px var(--mono);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+        .ctrl-btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 5px 9px;
+            background: var(--card);
+            border: 1.5px solid var(--rule-strong);
+            color: var(--ink);
+            font: 700 10px var(--mono);
+            text-transform: uppercase;
+            cursor: pointer;
+            white-space: nowrap;
+            box-shadow: 2px 2px 0 var(--rule-strong);
+            transition: transform 0.14s ease, background-color 0.15s ease;
+        }
+        .ctrl-btn:hover { background: var(--yellow); color: #141311; transform: translateY(-1px); }
+        .ctrl-btn[aria-pressed="false"] { opacity: 0.78; }
+        .menu-btn {
+            display: none;
+            background: var(--yellow);
+            color: #141311;
+            border: 2px solid #141311;
+            padding: 5px 11px;
+            font: 700 11px var(--mono);
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 2px 2px 0 #141311;
+        }
+
+        /* ==========================================================================
+           ZINE LAYOUT, TORN PAPER CARDS & COLLAGE SECTIONS
+           ========================================================================== */
+        .wrap {
+            position: relative;
+            z-index: 2;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 20px 24px 96px;
+        }
+        .section-block {
+            position: relative;
+            padding: 64px 0;
+            contain: layout style;
+        }
+        .section-block + .section-block {
+            border-top: 2px dashed var(--rule);
+        }
+
+        .chapter-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 34px;
+        }
+        .chapter-tape-tag {
+            display: inline-block;
+            font: 700 11px var(--mono);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            background: var(--yellow);
+            color: #141311;
+            border: 1.5px solid #141311;
+            padding: 4px 12px;
+            margin-bottom: 10px;
+            transform: rotate(-1.5deg);
+            box-shadow: 3px 3px 0 #141311;
+        }
+        .chapter-title {
+            font: 400 clamp(32px, 4.8vw, 52px)/1.04 var(--brush);
+            color: var(--ink);
+            text-shadow: 2px 2px 0 var(--paper);
+        }
+        .chapter-title em {
+            font-style: normal;
+            color: var(--accent);
+        }
+        .chapter-sub {
+            max-width: 380px;
+            padding: 10px 14px;
+            background: var(--card);
+            border: 1.5px solid var(--rule-strong);
+            box-shadow: 3px 3px 0 var(--rule-strong);
+            font-size: 13.5px;
+            color: var(--body);
+            transform: rotate(0.7deg);
+        }
+
+        /* Signature Zine Paper Card with Masking Tape & Offset Ink Shadow */
+        .zine-card {
+            position: relative;
+            background: var(--card);
+            border: 2px solid var(--rule-strong);
+            padding: 26px;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s var(--ease);
+        }
+        .zine-card:hover {
+            transform: translate(-2px, -2px);
+        }
+        .zine-card.has-tape::before {
+            content: "";
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2deg);
+            width: 88px;
+            height: 22px;
+            background: var(--tape);
+            border: 1px solid rgba(20, 19, 17, 0.2);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
+            clip-path: polygon(3% 8%, 97% 0%, 100% 92%, 95% 100%, 2% 94%, 0% 16%);
+            pointer-events: none;
+        }
+        .zine-card.grid-paper {
+            background-color: var(--card);
+            background-image:
+                linear-gradient(to right, rgba(22, 76, 181, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(22, 76, 181, 0.08) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        body.dark-mode .zine-card.grid-paper {
+            background-image:
+                linear-gradient(to right, rgba(245, 241, 230, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(245, 241, 230, 0.06) 1px, transparent 1px);
+        }
+        .pin-dot {
+            position: absolute;
+            top: -9px;
+            right: 22px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #ff6b60, #c81b12 70%);
+            border: 2px solid #141311;
+            box-shadow: 2px 3px 0 rgba(20, 19, 17, 0.4);
+            pointer-events: none;
+        }
+
+        /* ==========================================================================
+           01. HERO — "A LITTLE ABOUT ME" + CUTOUT STICKER PORTRAIT
+           ========================================================================== */
+        .hero-spread {
+            display: grid;
+            grid-template-columns: 1.18fr 0.92fr;
+            gap: 42px;
+            align-items: center;
+        }
+        .hero-torn-sheet {
+            position: relative;
+            background: var(--card);
+            border: 2.5px solid var(--rule-strong);
+            padding: 32px 30px;
+            box-shadow: 8px 8px 0 var(--rule-strong);
+            transform: rotate(-0.6deg);
+        }
+        .hero-torn-sheet::before {
+            content: "";
+            position: absolute;
+            top: -14px;
+            right: 34px;
+            width: 102px;
+            height: 24px;
+            background: var(--tape);
+            border: 1px solid rgba(20, 19, 17, 0.22);
+            transform: rotate(4deg);
+            clip-path: polygon(2% 6%, 98% 0%, 100% 94%, 96% 100%, 3% 94%, 0% 18%);
+        }
+        .hero-tape-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 12px;
+            background: var(--yellow);
+            color: #141311;
+            border: 2px solid #141311;
+            font: 700 11px var(--mono);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transform: rotate(-2deg);
+            box-shadow: 3px 3px 0 #141311;
+            margin-bottom: 18px;
+        }
+        .hero-kicker-brush {
+            display: block;
+            font: 400 clamp(38px, 5.6vw, 62px)/0.96 var(--brush);
+            color: var(--ink);
+            letter-spacing: 0.01em;
+            margin-bottom: 6px;
+        }
+        .hero-name-red {
+            display: block;
+            font: 400 clamp(26px, 3.6vw, 40px)/1.08 var(--brush);
+            color: var(--red);
+            margin-bottom: 16px;
+            transform: rotate(-0.8deg);
+        }
+        body.dark-mode .hero-name-red { color: #ff564d; }
+        .hero-lead {
+            font-size: 15.5px;
+            line-height: 1.72;
+            color: var(--body);
+            margin-bottom: 16px;
+        }
+        .ticker-strip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 11px;
+            background: var(--well);
+            border: 1.5px solid var(--rule-strong);
+            font: 600 11.5px var(--mono);
+            color: var(--blue);
+            margin-bottom: 18px;
+        }
+        body.dark-mode .ticker-strip { color: #6fa3ff; }
+        .hero-quote {
+            border-left: 4px solid var(--red);
+            padding: 8px 0 8px 16px;
+            margin-bottom: 16px;
+            background: var(--accent-soft);
+        }
+        .hero-quote small {
+            display: block;
+            font: 700 9.5px var(--mono);
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 2px;
+        }
+        .hero-quote p {
+            font: 700 17.5px/1.38 var(--sans);
+            font-style: italic;
+            color: var(--ink);
+        }
+        .daily-insight-strip {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            padding: 10px 12px;
+            background: var(--well);
+            border: 1.5px dashed var(--rule-strong);
+            margin-bottom: 22px;
+            font-size: 12.8px;
+            color: var(--body);
+        }
+        .daily-insight-strip b {
+            font: 700 10px var(--mono);
+            background: var(--ink);
+            color: var(--paper);
+            padding: 2px 6px;
+            white-space: nowrap;
+        }
+        .action-row { display: flex; flex-wrap: wrap; gap: 10px; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            font: 700 13px var(--sans);
+            border: 2px solid var(--rule-strong);
+            background: var(--card);
+            color: var(--ink);
+            cursor: pointer;
+            box-shadow: 4px 4px 0 var(--rule-strong);
+            transition: transform 0.15s var(--ease), background-color 0.15s ease;
+        }
+        .btn:hover { transform: translate(-2px, -2px); background: var(--yellow); color: #141311; }
+        .btn:active { transform: translate(2px, 2px); }
+        .btn-primary {
+            background: var(--red);
+            color: #fcfaf3;
+            border-color: #141311;
+            box-shadow: 4px 4px 0 #141311;
+        }
+        .btn-primary:hover { background: #164cb5; color: #fcfaf3; }
+
+        /* ==========================================================================
+           CUTOUT B&W STICKER PORTRAIT + CURVED MARKER ARROWS + YELLOW TORN TAPE
+           ========================================================================== */
+        .sticker-stage {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 18px 10px 10px;
+        }
+        .sticker-note-top {
+            position: absolute;
+            top: -4px;
+            left: 16px;
+            font: 400 19px var(--brush);
+            color: var(--ink);
+            transform: rotate(-7deg);
+            text-shadow: 2px 2px 0 var(--paper);
+            pointer-events: none;
+            z-index: 5;
+        }
+        .marker-arrow-tr {
+            position: absolute;
+            top: 26px;
+            right: 8px;
+            width: 58px;
+            height: 58px;
+            color: var(--ink);
+            pointer-events: none;
+            z-index: 5;
+        }
+        .marker-arrow-bl {
+            position: absolute;
+            bottom: 84px;
+            left: 0;
+            width: 62px;
+            height: 56px;
+            color: var(--ink);
+            pointer-events: none;
+            z-index: 5;
+        }
+        .portrait-cutout-shadow {
+            position: relative;
+            width: 100%;
+            max-width: 348px;
+            filter: drop-shadow(8px 10px 0 rgba(20, 19, 17, 0.88));
+            transform: translateZ(0);
+            transition: transform 0.3s var(--ease);
+        }
+        .portrait-cutout-shadow:hover {
+            transform: rotate(1deg) translateY(-4px) translateZ(0);
+        }
+        .portrait-cutout-paper {
+            background: #ffffff;
+            padding: 12px 12px 16px;
+            clip-path: polygon(
+                10% 3%, 27% 0%, 51% 2%, 76% 0%, 91% 5%,
+                98% 22%, 96% 49%, 100% 74%, 95% 95%,
+                74% 98%, 49% 96%, 22% 99%, 4% 94%,
+                0% 70%, 3% 42%, 1% 18%
+            );
+        }
+        .photo-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            background: #e8e3d6;
+            clip-path: polygon(
+                8% 2%, 28% 0%, 52% 1.5%, 77% 0%, 93% 4%,
+                99% 22%, 97% 50%, 100% 76%, 96% 96%,
+                73% 99%, 48% 97%, 21% 100%, 3% 95%,
+                0% 71%, 2% 42%, 0.5% 17%
+            );
+        }
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            display: block;
+            filter: grayscale(100%) contrast(1.22) brightness(1.03);
+            transition: filter 0.35s ease, transform 0.4s var(--ease);
+        }
+        .portrait-cutout-shadow:hover .photo-frame img {
+            filter: grayscale(15%) contrast(1.08) brightness(1.02);
+            transform: scale(1.03);
+        }
+        .photo-fallback {
+            display: none;
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: #f3eee2;
+            color: #141311;
+        }
+        .photo-fallback span {
+            font: 400 72px/1 var(--brush);
+            color: #141311;
+        }
+        .yellow-torn-tape {
+            position: relative;
+            z-index: 6;
+            margin-top: -32px;
+            padding: 10px 26px;
+            background: #f8cf1d;
+            color: #141311;
+            font: 400 18px var(--brush);
+            letter-spacing: 0.04em;
+            transform: rotate(-4.5deg) translateZ(0);
+            clip-path: polygon(
+                1% 12%, 14% 3%, 34% 7%, 58% 1%, 82% 6%, 99% 0%,
+                97% 28%, 100% 62%, 96% 94%,
+                81% 99%, 56% 92%, 31% 100%, 10% 93%, 0% 97%, 3% 56%
+            );
+            filter: drop-shadow(3px 5px 0 rgba(20, 19, 17, 0.35));
+            user-select: none;
+        }
+        .portrait-sub-pills {
+            display: flex;
+            gap: 8px;
+            margin-top: 14px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .sub-pill {
+            padding: 4px 11px;
+            background: var(--card);
+            border: 1.5px solid var(--rule-strong);
+            font: 700 10.5px var(--mono);
+            letter-spacing: 0.08em;
+            color: var(--ink);
+            box-shadow: 2px 2px 0 var(--rule-strong);
+        }
+
+        /* ==========================================================================
+           02. ABOUT — NOTEBOOK PAPER ESSAY + 4 STICKY ZINE NOTES
+           ========================================================================== */
+        .about-essay-card {
+            display: grid;
+            grid-template-columns: 0.36fr 1fr;
+            gap: 28px;
+            align-items: center;
+            margin-bottom: 28px;
+        }
+        .about-pull {
+            font: 400 26px/1.2 var(--brush);
+            color: var(--red);
+            transform: rotate(-1.5deg);
+        }
+        body.dark-mode .about-pull { color: #ff5b52; }
+        .about-body {
+            font-size: 16px;
+            line-height: 1.78;
+            color: var(--ink);
+        }
+        .about-body strong {
+            background: var(--yellow);
+            color: #141311;
+            padding: 0 5px;
+            font-weight: 700;
+        }
+
+        .sticky-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+        .sticky-note {
+            position: relative;
+            padding: 22px 18px;
+            border: 2px solid #141311;
+            box-shadow: 5px 5px 0 #141311;
+            transition: transform 0.18s var(--ease);
+        }
+        .sticky-note:nth-child(1) { background: var(--card); transform: rotate(-1deg); }
+        .sticky-note:nth-child(2) { background: #eef4ff; color: #141311; transform: rotate(1deg); }
+        .sticky-note:nth-child(3) { background: #f8cf1d; color: #141311; transform: rotate(-1.2deg); }
+        .sticky-note:nth-child(4) { background: var(--card); transform: rotate(0.9deg); }
+        body.dark-mode .sticky-note:nth-child(2) { background: #1c2742; color: #f5f1e6; }
+        .sticky-note:hover { transform: rotate(0deg) translateY(-3px); }
+        .sticky-kicker {
+            display: inline-block;
+            font: 700 9.5px var(--mono);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 2px 7px;
+            background: #141311;
+            color: #fcfaf3;
+            margin-bottom: 10px;
+        }
+        .sticky-val {
+            font: 700 20px/1.2 var(--sans);
+            margin-bottom: 6px;
+        }
+        .sticky-note p { font-size: 13px; opacity: 0.88; }
+
+        /* ==========================================================================
+           03. NOW — TWO-TRACK ZINE SPREAD
+           ========================================================================== */
+        .now-split {
+            display: grid;
+            grid-template-columns: 1.12fr 0.88fr;
+            gap: 28px;
+            align-items: start;
+        }
+        .now-heading {
+            font: 700 clamp(22px, 2.8vw, 28px)/1.2 var(--sans);
+            color: var(--ink);
+            margin-bottom: 14px;
+        }
+        .now-narrative p {
+            color: var(--body);
+            font-size: 15px;
+            line-height: 1.76;
+            margin-bottom: 14px;
+        }
+        .now-narrative strong { color: var(--ink); }
+
+        .track-tabs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+        .track-tab {
+            padding: 9px 10px;
+            background: var(--well);
+            border: 2px solid var(--rule-strong);
+            color: var(--ink);
+            font: 700 11px var(--mono);
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 2px 2px 0 var(--rule-strong);
+            transition: background-color 0.16s ease, color 0.16s ease;
+        }
+        .track-tab:hover { background: var(--yellow); color: #141311; }
+        .track-tab.active {
+            background: var(--blue);
+            color: #fcfaf3;
+            border-color: #141311;
+            box-shadow: 3px 3px 0 #141311;
+        }
+        .focus-pane { display: none; }
+        .focus-pane.active { display: block; }
+        .focus-pane-title {
+            font: 700 18px/1.25 var(--sans);
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+
+        /* ==========================================================================
+           04. CURIOSITY LAB — SIX INTERACTIVE COLLAGE WORKBENCHES
+           ========================================================================== */
+        .lab-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 26px;
+        }
+        .lab-plate { display: flex; flex-direction: column; }
+        .plate-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .plate-badge {
+            display: inline-block;
+            padding: 3px 9px;
+            background: var(--accent);
+            color: #fcfaf3;
+            border: 1.5px solid #141311;
+            font: 700 10px var(--mono);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .plate-tag-right {
+            font: 700 10px var(--mono);
+            color: var(--muted);
+            text-transform: uppercase;
+        }
+        .plate-title {
+            font: 700 22px/1.2 var(--sans);
+            color: var(--ink);
+            margin-bottom: 8px;
+        }
+        .plate-desc {
+            font-size: 14px;
+            color: var(--body);
+            line-height: 1.66;
+        }
+        .plate-desc strong { color: var(--ink); }
+
+        .play-box {
+            margin-top: 16px;
+            padding: 15px;
+            background: var(--well);
+            border: 2px solid var(--rule-strong);
+        }
+        .play-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 11px;
+            font: 700 10.5px var(--mono);
+            color: var(--accent-2);
+        }
+        .mini-btn {
+            padding: 5px 11px;
+            border: 1.5px solid #141311;
+            background: var(--yellow);
+            color: #141311;
+            font: 700 10.5px var(--mono);
+            cursor: pointer;
+            box-shadow: 2px 2px 0 #141311;
+            transition: transform 0.14s ease, background-color 0.15s ease;
+        }
+        .mini-btn:hover { background: var(--red); color: #fcfaf3; transform: translate(-1px, -1px); }
+        .mini-btn:active { transform: translate(1px, 1px); box-shadow: none; }
+        .mini-btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; box-shadow: none; }
+
+        .readout-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border: 1.5px solid var(--rule-strong);
+            margin-top: 10px;
+            background: var(--card);
+        }
+        .readout-cell {
+            padding: 7px 9px;
+            border-right: 1.5px solid var(--rule);
+        }
+        .readout-cell:last-child { border-right: none; }
+        .readout-cell span {
+            display: block;
+            font: 600 8.5px var(--mono);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 2px;
+        }
+        .readout-cell strong {
+            font: 700 11.5px var(--mono);
+            color: var(--ink);
+        }
+
+        /* DNA Workbench */
+        .dna-codons {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+        @keyframes dnaRefreshFlash {
+            0% { transform: scale(0.96); opacity: 0.55; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .dna-codons.refreshed { animation: dnaRefreshFlash 0.24s var(--ease); }
+        .dna-slot {
+            padding: 8px 4px;
+            background: var(--card);
+            border: 1.5px solid var(--rule-strong);
+            text-align: center;
+            font: 700 12px var(--mono);
+            transition: transform 0.15s var(--ease), background-color 0.15s ease;
+        }
+        .dna-slot:nth-child(3) { margin-right: 4px; }
+        .dna-slot.current {
+            background: var(--yellow);
+            color: #141311;
+            transform: translateY(-2px);
+            box-shadow: 2px 3px 0 #141311;
+        }
+        .dna-slot.matched {
+            background: rgba(22, 76, 181, 0.14);
+            border-color: var(--blue);
+        }
+        .dna-slot.wrong {
+            background: rgba(217, 38, 28, 0.22);
+            border-color: var(--red);
+        }
+        .dna-top { display: block; font-size: 13px; }
+        .dna-bond { display: block; color: var(--muted); font-size: 11px; line-height: 1; margin: 3px 0; }
+        .dna-slot.matched .dna-bond { color: var(--red); }
+        .dna-bot { display: block; color: var(--blue); font-size: 13px; }
+        .dna-slot.current .dna-bot { color: #141311; }
+        .base-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+        .base-btns button {
+            flex: 1;
+            min-width: 58px;
+            padding: 7px 4px;
+            border: 1.5px solid var(--rule-strong);
+            background: var(--card);
+            color: var(--ink);
+            font: 700 11.5px var(--mono);
+            cursor: pointer;
+            box-shadow: 2px 2px 0 var(--rule-strong);
+            transition: background-color 0.14s, color 0.14s;
+        }
+        .base-btns button:hover { background: var(--blue); color: #fcfaf3; }
+        .mrna-strip {
+            margin-top: 10px;
+            padding: 10px 12px;
+            border: 2px dashed var(--red);
+            background: var(--card);
+            font: 600 11px/1.6 var(--mono);
+            color: var(--ink);
+            display: none;
+        }
+        .mrna-strip.visible { display: block; }
+        .mrna-strip span { color: var(--red); font-weight: 700; }
+
+        /* Arm Flex, Sugar Bar, Brain Spark */
+        .arm-stage {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 6px 0;
+        }
+        .arm-svg { width: 138px; height: 86px; flex-shrink: 0; overflow: visible; }
+        .muscle-controls { flex: 1; font-size: 12.5px; color: var(--body); }
+        .muscle-slider {
+            width: 100%;
+            accent-color: var(--red);
+            cursor: pointer;
+            margin-top: 6px;
+        }
+        .balance-bar {
+            height: 10px;
+            background: var(--card);
+            border: 1.5px solid var(--rule-strong);
+            overflow: hidden;
+        }
+        .balance-fill {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, var(--blue), var(--red));
+            transform: scaleX(0.5);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        .brain-nodes { display: flex; align-items: center; gap: 10px; padding: 8px 0; }
+        .brain-dot {
+            width: 16px; height: 16px;
+            border-radius: 50%;
+            background: var(--red);
+            border: 2px solid #141311;
+        }
+        .brain-wire {
+            flex: 1;
+            height: 4px;
+            background: var(--blue);
+            opacity: 0.45;
+            transform: scaleY(1);
+            transition: transform 0.22s ease, opacity 0.22s ease;
+        }
+
+        /* Darkroom Canvas Instruments (Prism & ECG) */
+        .lab-canvas-box {
+            position: relative;
+            width: 100%;
+            height: 205px;
+            border: 2px solid #141311;
+            background: #0d0f12;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .lab-canvas-box canvas { width: 100%; height: 100%; display: block; }
+        .canvas-badge {
+            position: absolute;
+            top: 8px; left: 10px;
+            font: 700 9px var(--mono);
+            letter-spacing: 0.08em;
+            color: #f8cf1d;
+            background: rgba(13, 15, 18, 0.9);
+            padding: 3px 7px;
+            border: 1px solid rgba(248, 207, 29, 0.45);
+            pointer-events: none;
+        }
+        .prism-ctrl-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 6px;
+        }
+        .slider-lbl {
+            display: flex;
+            justify-content: space-between;
+            font: 700 9.5px var(--mono);
+            letter-spacing: 0.05em;
+            color: var(--muted);
+            text-transform: uppercase;
+        }
+        .slider-lbl b { color: var(--red); }
+        .bpm-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+        .micro-tab {
+            padding: 4px 8px;
+            border: 1.5px solid var(--rule-strong);
+            background: var(--card);
+            color: var(--ink);
+            font: 700 9.5px var(--mono);
+            cursor: pointer;
+            transition: background-color 0.14s, color 0.14s;
+        }
+        .micro-tab:hover { background: var(--yellow); color: #141311; }
+        .micro-tab.active {
+            background: var(--blue);
+            color: #fcfaf3;
+            border-color: #141311;
+        }
+
+        .note-toggle {
+            margin-top: 16px;
+            padding-top: 12px;
+            border-top: 1.5px dashed var(--rule);
+        }
+        .note-toggle summary {
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font: 700 12.5px var(--sans);
+            color: var(--blue);
+        }
+        body.dark-mode .note-toggle summary { color: #74a5ff; }
+        .note-toggle summary::-webkit-details-marker { display: none; }
+        .note-toggle summary::after { content: "+"; font-family: var(--mono); font-size: 15px; }
+        .note-toggle[open] summary::after { content: "−"; }
+        .note-toggle p { margin-top: 8px; font-size: 13px; color: var(--body); line-height: 1.65; }
+
+        /* ==========================================================================
+           05. ACADEMICS & QUIZ
+           ========================================================================== */
+        .academics-split {
+            display: grid;
+            grid-template-columns: 0.94fr 1.06fr;
+            gap: 28px;
+            align-items: start;
+        }
+        .school-name {
+            font: 700 clamp(24px, 3vw, 32px)/1.14 var(--sans);
+            color: var(--ink);
+            margin: 10px 0 18px;
+        }
+        .subject-ledger {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .subject-cell {
+            padding: 12px 10px;
+            background: var(--well);
+            border: 2px solid var(--rule-strong);
+            box-shadow: 3px 3px 0 var(--rule-strong);
+            text-align: center;
+        }
+        .subject-cell b {
+            display: block;
+            font: 400 28px/1 var(--brush);
+            color: var(--red);
+            margin-bottom: 4px;
+        }
+        .subject-cell:nth-child(2) b { color: var(--blue); }
+        .subject-cell span {
+            font: 700 11px var(--mono);
+            text-transform: uppercase;
+            color: var(--ink);
+        }
+
+        .quiz-question {
+            font: 700 14.8px/1.46 var(--sans);
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+        .quiz-opt {
+            padding: 9px 12px;
+            border: 1.5px solid var(--rule-strong);
+            background: var(--card);
+            color: var(--ink);
+            font: 600 12.5px var(--sans);
+            text-align: left;
+            cursor: pointer;
+            box-shadow: 2px 2px 0 var(--rule-strong);
+            transition: background-color 0.14s, transform 0.14s ease;
+        }
+        .quiz-opt:hover:not(:disabled) { background: var(--yellow); color: #141311; transform: translate(-1px, -1px); }
+        .quiz-opt.correct { background: #1e7e4f; border-color: #141311; color: #fcfaf3; }
+        .quiz-opt.wrong { background: #d9261c; border-color: #141311; color: #fcfaf3; }
+        .quiz-foot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+            min-height: 28px;
+        }
+        .quiz-feedback { font: 600 12.5px var(--sans); color: var(--blue); flex: 1; }
+        body.dark-mode .quiz-feedback { color: #82b0ff; }
+
+        /* ==========================================================================
+           06. LEADERSHIP
+           ========================================================================== */
+        .leadership-band {
+            display: grid;
+            grid-template-columns: 0.42fr 1fr;
+            gap: 32px;
+            align-items: start;
+        }
+        .leadership-title {
+            font: 400 clamp(28px, 3.4vw, 38px)/1.08 var(--brush);
+            color: var(--ink);
+            margin: 10px 0 6px;
+        }
+        .numbered-duties { list-style: none; display: grid; gap: 12px; }
+        .numbered-duties li {
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            gap: 12px;
+            padding: 14px 16px;
+            background: var(--well);
+            border: 1.5px solid var(--rule-strong);
+            font-size: 14.5px;
+            color: var(--body);
+        }
+        .numbered-duties li b {
+            display: grid;
+            place-items: center;
+            width: 30px; height: 30px;
+            background: var(--yellow);
+            color: #141311;
+            border: 1.5px solid #141311;
+            font: 700 11px var(--mono);
+        }
+
+        /* ==========================================================================
+           07. MILESTONES — 99% STAMP + OPTICAL MICROSCOPE LAB
+           ========================================================================== */
+        .milestones-split {
+            display: grid;
+            grid-template-columns: 0.68fr 1.32fr;
+            gap: 28px;
+            align-items: start;
+        }
+        .stat-giant {
+            font: 400 clamp(76px, 9.5vw, 114px)/0.92 var(--brush);
+            color: var(--red);
+            text-shadow: 4px 4px 0 var(--yellow);
+            margin: 12px 0 14px;
+            transform: rotate(-2deg);
+            display: inline-block;
+        }
+        .microscope-lab {
+            margin-top: 16px;
+            padding: 16px;
+            background: var(--well);
+            border: 2px solid var(--rule-strong);
+        }
+        .micro-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+        }
+        .slide-tabs, .zoom-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+        .micro-stage-grid {
+            display: grid;
+            grid-template-columns: 186px 1fr;
+            gap: 18px;
+            align-items: center;
+        }
+        .eyepiece-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .eyepiece-housing {
+            width: 178px;
+            height: 178px;
+            border-radius: 50%;
+            border: 4px solid #141311;
+            background: radial-gradient(circle at 50% 50%, #14241e 0%, #070e0b 72%, #030605 100%);
+            box-shadow: 4px 5px 0 var(--yellow), inset 0 0 28px rgba(0, 0, 0, 0.92);
+            position: relative;
+            overflow: hidden;
+            cursor: grab;
+            user-select: none;
+            touch-action: none;
+        }
+        .eyepiece-housing:active { cursor: grabbing; }
+        .eyepiece-housing::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background:
+                linear-gradient(to right, transparent 49.5%, rgba(255,255,255,0.16) 50%, transparent 50.5%),
+                linear-gradient(to bottom, transparent 49.5%, rgba(255,255,255,0.16) 50%, transparent 50.5%),
+                radial-gradient(circle at center, transparent 58%, rgba(0, 0, 0, 0.72) 100%);
+        }
+        .eyepiece-stage {
+            width: 100%; height: 100%;
+            display: grid;
+            place-items: center;
+            will-change: transform, filter;
+        }
+        .eyepiece-hint { font: 700 9px var(--mono); letter-spacing: 0.06em; color: var(--muted); text-align: center; }
+        @keyframes pondSwim {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(6px, -5px) rotate(4deg); }
+        }
+        .swim-protozoa { animation: pondSwim 4.5s ease-in-out infinite; transform-origin: center; }
+
+        /* ==========================================================================
+           08. CONNECT & VISITOR FEEDBACK (ZERO FLOAT-UP BADGE)
+           ========================================================================== */
+        .connect-split {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 28px;
+            align-items: stretch;
+        }
+        .poll-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 16px;
+        }
+        .poll-btn {
+            padding: 12px 14px;
+            border: 2px solid var(--rule-strong);
+            background: var(--well);
+            color: var(--ink);
+            font: 700 13px var(--sans);
+            cursor: pointer;
+            text-align: left;
+            box-shadow: 3px 3px 0 var(--rule-strong);
+            transition: background-color 0.14s ease, color 0.14s ease, transform 0.14s ease;
+        }
+        .poll-btn:hover { background: var(--yellow); color: #141311; transform: translate(-1px, -1px); }
+        .poll-btn.picked {
+            background: var(--red);
+            color: #fcfaf3;
+            border-color: #141311;
+            box-shadow: 4px 4px 0 #141311;
+        }
+        .poll-reply-box {
+            margin-top: 16px;
+            padding: 10px 14px;
+            border-left: 4px solid transparent;
+            font: 600 14.5px/1.55 var(--sans);
+            font-style: italic;
+            color: var(--ink);
+            min-height: 28px;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+        .poll-reply-box.has-reply {
+            border-left-color: var(--blue);
+            background: var(--well);
+        }
+
+        .linkedin-monograph {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: var(--blue);
+            color: #fcfaf3;
+            border: 2.5px solid #141311;
+            padding: 28px;
+            box-shadow: 7px 7px 0 #141311;
+            transition: transform 0.2s var(--ease);
+        }
+        .linkedin-monograph:hover { transform: translate(-3px, -3px); }
+        .linkedin-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .linkedin-icon {
+            width: 44px; height: 44px;
+            background: var(--yellow);
+            color: #141311;
+            border: 2px solid #141311;
+            display: grid;
+            place-items: center;
+            box-shadow: 3px 3px 0 #141311;
+        }
+        .linkedin-arrow {
+            font: 700 22px var(--mono);
+            color: var(--yellow);
+            transition: transform 0.2s var(--ease);
+        }
+        .linkedin-monograph:hover .linkedin-arrow { transform: translate(3px, -3px); }
+
+        .check-list { list-style: none; display: grid; gap: 10px; }
+        .check-list li {
+            position: relative;
+            padding-left: 18px;
+            color: var(--body);
+            font-size: 13.8px;
+            line-height: 1.62;
+        }
+        .check-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--red);
+            font-weight: 700;
+        }
+
+        /* ==========================================================================
+           UV BLACKLIGHT SPOTLIGHT, LOUPE & COMPACT TAPED LAB DOCK
+           ========================================================================== */
+        .uv-secret {
+            position: absolute;
+            bottom: 10px;
+            right: 12px;
+            font: 700 10px var(--mono);
+            color: #f3e8ff;
+            background: #581c87;
+            border: 1.5px dashed #d8b4fe;
+            padding: 3px 8px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.14s ease, transform 0.18s ease;
+            z-index: 8;
+        }
+        .uv-secret.uv-lit { opacity: 1; transform: scale(1.02); }
+        #uv-ring {
+            position: fixed;
+            left: var(--uv-x);
+            top: var(--uv-y);
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(147, 51, 234, 0.26) 0%, rgba(37, 99, 235, 0.12) 52%, transparent 72%);
+            border: 2px dashed rgba(147, 51, 234, 0.7);
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            z-index: 90;
+            display: none;
+        }
+        body.uv-active #uv-ring { display: block; }
+
+        #loupe-ring {
+            position: fixed;
+            left: var(--uv-x);
+            top: var(--uv-y);
+            width: 146px;
+            height: 146px;
+            border-radius: 50%;
+            border: 3px solid var(--red);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25), inset 0 0 16px rgba(255, 255, 255, 0.2);
+            background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.2), transparent 60%);
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            z-index: 91;
+            display: none;
+        }
+        #loupe-ring::after {
+            content: "1.2x LOUPE";
+            position: absolute;
+            bottom: -22px;
+            left: 50%;
+            transform: translateX(-50%);
+            font: 700 9px var(--mono);
+            background: #141311;
+            color: #f8cf1d;
+            padding: 2px 7px;
+            white-space: nowrap;
+        }
+        body.loupe-active #loupe-ring { display: block; }
+        body.loupe-active .loupe-item { transition: transform 0.16s ease-out; }
+        body.loupe-active .loupe-item.loupe-target {
+            transform: scale(1.045);
+            z-index: 15;
+        }
+
+        .lab-dock {
+            position: fixed;
+            bottom: 18px;
+            right: 20px;
+            z-index: 80;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 9px;
+            background: var(--card);
+            border: 2px solid #141311;
+            box-shadow: 4px 4px 0 #141311;
+        }
+        .dock-label {
+            font: 700 9.5px var(--mono);
+            color: var(--muted);
+            padding: 0 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .dock-tool {
+            padding: 5px 9px;
+            border: 1.5px solid #141311;
+            background: var(--well);
+            color: var(--ink);
+            font: 700 10px var(--mono);
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background-color 0.14s, color 0.14s;
+        }
+        .dock-tool:hover { background: var(--yellow); color: #141311; }
+        .dock-tool[aria-pressed="true"] {
+            background: var(--red);
+            color: #fcfaf3;
+        }
+
+        footer {
+            position: relative;
+            z-index: 2;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 22px 24px 78px;
+            border-top: 2px solid var(--rule-strong);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            font: 600 11.5px var(--mono);
+            color: var(--ink);
+        }
+        footer .top-pill {
+            padding: 5px 12px;
+            background: var(--yellow);
+            color: #141311;
+            border: 1.5px solid #141311;
+            box-shadow: 2px 2px 0 #141311;
+        }
+
+        /* ==========================================================================
+           RESPONSIVE BREAKPOINTS
+           ========================================================================== */
+        @media (max-width: 1020px) {
+            .hero-spread,
+            .now-split,
+            .academics-split,
+            .leadership-band,
+            .milestones-split,
+            .connect-split,
+            .lab-grid,
+            .about-essay-card {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+            .sticky-grid { grid-template-columns: repeat(2, 1fr); }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 66px; left: 0; right: 0;
+                background: var(--paper);
+                border-bottom: 2px solid var(--rule-strong);
+                padding: 14px 22px 18px;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 8px;
+            }
+            .nav-links.open { display: flex; }
+            .nav-link:nth-child(odd), .nav-link:nth-child(even) { transform: none; }
+            .menu-btn { display: inline-block; }
+            .scene-pill { display: none; }
+        }
+        @media (max-width: 620px) {
+            .micro-stage-grid, .prism-ctrl-row { grid-template-columns: 1fr; }
+            .micro-stage-grid { justify-items: center; }
+            .portal-corner { display: none; }
+        }
+        @media (max-width: 560px) {
+            .wrap { padding: 14px 16px 86px; }
+            .nav-box { padding: 0 14px; }
+            .section-block { padding: 48px 0; }
+            .sticky-grid, .poll-grid, .quiz-options { grid-template-columns: 1fr; }
+            .sticky-note { transform: none !important; }
+            .hero-torn-sheet { padding: 24px 18px; transform: none; }
+            .dock-label { display: none; }
+            .lab-dock { right: 12px; bottom: 12px; }
+            .dna-codons { gap: 4px; }
+            .portal-paper-card { padding: 34px 20px 30px; }
+            .marker-arrow-tr, .marker-arrow-bl { display: none; }
+        }
+    </style>
+</head>
+<body class="locked" data-scene="0">
+    <!-- Pre-Decoded GPU Paint-Stroke Background Stage (Zero DOM Mutation on Scroll) -->
+    <div class="bg-stage" id="bg-stage" aria-hidden="true">
+        <div class="bg-paper-grain"></div>
+    </div>
+
+    <!-- Pre-Rendered Sprite Star Rain Canvas -->
+    <canvas id="star-rain-canvas" aria-hidden="true"></canvas>
+
+    <div id="uv-ring" aria-hidden="true"></div>
+    <div id="loupe-ring" aria-hidden="true"></div>
+
+    <!-- OPENING PORTAL IN MATCHING PAINT-SPLASH COLLAGE THEME -->
+    <div class="portal-overlay" id="portal-overlay" role="dialog" aria-modal="true" aria-labelledby="portal-title">
+        <img class="portal-brush-bg" id="portal-brush-img" alt="" aria-hidden="true">
+
+        <span class="portal-corner tl">SHASWAT UPADHYAY</span>
+        <span class="portal-corner tr">CLASS OF 2027</span>
+        <span class="portal-corner bl">BIOLOGY &amp; PHYSICS</span>
+        <span class="portal-corner br">PCB STREAM</span>
+
+        <div class="portal-paper-card">
+            <span class="portal-eyebrow">SHASWAT UPADHYAY · 2027</span>
+            <h2 class="portal-headline" id="portal-title">Push the button to know <em>a little about me.</em></h2>
+
+            <div class="shutter-assembly" id="shutter-assembly">
+                <svg class="shutter-dial-svg" viewBox="0 0 220 220" aria-hidden="true">
+                    <circle cx="110" cy="110" r="100" fill="none" stroke="#141311" stroke-width="2" stroke-dasharray="6 9"/>
+                    <circle cx="110" cy="110" r="88" fill="none" stroke="#164cb5" stroke-width="1.5" opacity="0.6"/>
+                    <line x1="110" y1="3" x2="110" y2="16" stroke="#d9261c" stroke-width="3"/>
+                    <line x1="110" y1="204" x2="110" y2="217" stroke="#d9261c" stroke-width="3"/>
+                    <line x1="3" y1="110" x2="16" y2="110" stroke="#164cb5" stroke-width="3"/>
+                    <line x1="204" y1="110" x2="217" y2="110" stroke="#164cb5" stroke-width="3"/>
+                </svg>
+                <div class="shutter-shockwave"></div>
+                <div class="shutter-well">
+                    <button type="button" class="portal-push-btn" id="portal-btn" data-custom-sound="true" aria-label="Push the button to know a little about me">
+                        <span class="push-emblem" aria-hidden="true">
+                            <svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round">
+                                <ellipse cx="14" cy="14" rx="11" ry="4.4"/>
+                                <ellipse cx="14" cy="14" rx="11" ry="4.4" transform="rotate(60 14 14)"/>
+                                <ellipse cx="14" cy="14" rx="11" ry="4.4" transform="rotate(120 14 14)"/>
+                                <circle cx="14" cy="14" r="2.5" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </span>
+                        <span class="push-btn-word">Push</span>
+                    </button>
+                </div>
+            </div>
+
+            <p class="portal-caption">Tap once to open</p>
+        </div>
+    </div>
+
+    <div id="scroll-bar" aria-hidden="true"></div>
+
+    <!-- Sticky Taped Zine Header -->
+    <header class="navbar">
+        <div class="nav-box">
+            <a href="#home" class="brand">
+                <span class="brand-badge">SU</span>
+                <span class="brand-name">Shaswat Upadhyay</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links" aria-label="Page sections">
+                <a href="#home" class="nav-link active" data-target-scene="0">Home</a>
+                <a href="#about" class="nav-link" data-target-scene="1">About</a>
+                <a href="#current" class="nav-link" data-target-scene="2">Now</a>
+                <a href="#interests" class="nav-link" data-target-scene="3">Curiosity</a>
+                <a href="#academics" class="nav-link" data-target-scene="4">Academics</a>
+                <a href="#leadership" class="nav-link" data-target-scene="5">Leadership</a>
+                <a href="#achievements" class="nav-link" data-target-scene="6">Milestones</a>
+                <a href="#connect" class="nav-link" data-target-scene="7">Connect</a>
+            </nav>
+
+            <div class="nav-right">
+                <div class="scene-pill" id="scene-pill">01 · Home</div>
+                <button type="button" class="ctrl-btn" id="theme-toggle" aria-pressed="false" title="Switch between Zine Paper and Dark Ink mode">Dark</button>
+                <button type="button" class="ctrl-btn" id="sound-toggle" aria-pressed="true" title="Toggle interactive sound effects">Sound: On</button>
+                <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false">Menu</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <!-- 01. HOME — "A LITTLE ABOUT ME" ZINE COVER & CUTOUT STICKER PORTRAIT -->
+        <section id="home" class="section-block" data-scene="0">
+            <div class="hero-spread">
+                <div class="hero-torn-sheet loupe-item">
+                    <span class="uv-secret">UV NOTE: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP</span>
+                    <div class="hero-tape-badge">
+                        <span id="hero-greeting">Class 12 Student · Class of 2027</span>
+                    </div>
+                    <h1>
+                        <span class="hero-kicker-brush">A LITTLE ABOUT ME</span>
+                        <span class="hero-name-red">SHASWAT UPADHYAY</span>
+                    </h1>
+                    <p class="hero-lead">
+                        I am a senior secondary student deeply fascinated by the mechanisms of living systems — from molecular genetics to neural plasticity — and how modern technology can advance human healthcare.
+                    </p>
+                    <div class="ticker-strip">
+                        <span>▸</span>
+                        <span id="typewriter">Exploring Biology &amp; Physics</span>
+                    </div>
+                    <blockquote class="hero-quote">
+                        <small>Guiding Philosophy</small>
+                        <p>“Self-doubt kills the inner self of one.”</p>
+                    </blockquote>
+                    <div class="daily-insight-strip">
+                        <b>DAILY INSIGHT</b>
+                        <span id="daily-fact-text">The human body produces approximately two million new red blood cells every single second.</span>
+                    </div>
+                    <div class="action-row">
+                        <a href="#current" class="btn btn-primary">What I’m Doing Now ↓</a>
+                        <a href="https://www.linkedin.com/in/shaswat-upadhyay-0b8280444" target="_blank" rel="noopener noreferrer" class="btn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            <span>LinkedIn ↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Cutout Monochrome Sticker Portrait + Marker Arrows + Torn Yellow Tape -->
+                <div class="sticker-stage">
+                    <span class="sticker-note-top">THIS IS ME!</span>
+                    <svg class="marker-arrow-tr" viewBox="0 0 70 70" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M56 10 Q42 36 14 48"/>
+                        <path d="M24 34 L12 49 L31 53"/>
+                    </svg>
+                    <svg class="marker-arrow-bl" viewBox="0 0 72 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M8 52 Q28 32 58 24"/>
+                        <path d="M42 15 L60 23 L48 39"/>
+                    </svg>
+
+                    <div class="portrait-cutout-shadow loupe-item">
+                        <div class="portrait-cutout-paper">
+                            <div class="photo-frame" id="photo-frame">
+                                <img src="profile.jpeg" alt="Shaswat Upadhyay" decoding="async" fetchpriority="high"
+                                     onerror="if(!this.dataset.alt){this.dataset.alt='1';this.src='profile.jpg';}else{this.style.display='none';document.getElementById('photo-fallback').style.display='flex';}">
+                                <div id="photo-fallback" class="photo-fallback">
+                                    <span>SU</span>
+                                    <p style="font-weight:700;margin-top:8px;font-size:14px;">Shaswat Upadhyay</p>
+                                    <small style="color:#656056;font-family:var(--mono);font-size:10.5px;margin-top:3px;">CLASS OF 2027</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="yellow-torn-tape">CLASS OF 2027</div>
+
+                    <div class="portrait-sub-pills">
+                        <span class="sub-pill">PCB STREAM</span>
+                        <span class="sub-pill">BIOLOGY &amp; PHYSICS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. ABOUT — NOTEBOOK PAPER ESSAY + 4 STICKY NOTES -->
+        <section id="about" class="section-block" data-scene="1">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">01 · Introduction</span>
+                    <h2 class="chapter-title">The person behind <em>the curiosity.</em></h2>
+                </div>
+                <p class="chapter-sub">Looking past rote definitions to understand how living organisms and physical laws actually work.</p>
+            </div>
+
+            <div class="zine-card grid-paper has-tape about-essay-card loupe-item">
+                <span class="uv-secret">UV NOTE: Caffeine competitively inhibits adenosine receptors</span>
+                <p class="about-pull">“Whenever I study a concept, I look for how it operates in the real world.”</p>
+                <p class="about-body">
+                    I am <strong>Shaswat</strong>, a student driven by the fundamental questions behind the textbook. Biology helps me understand the intricacies of the human body — from gene expression to neural circuits — while physics explains the forces and optics that govern our environment. Beyond the classroom, I enjoy listening to music, exploring scientific literature, and unwinding over a warm cup of tea.
+                </p>
+            </div>
+
+            <div class="sticky-grid">
+                <div class="sticky-note">
+                    <span class="sticky-kicker">Favorite Subjects</span>
+                    <div class="sticky-val">Biology &amp; Physics</div>
+                    <p>Life sciences paired with physical laws.</p>
+                </div>
+                <div class="sticky-note">
+                    <span class="sticky-kicker">Outside Class</span>
+                    <div class="sticky-val">Music &amp; Discovery</div>
+                    <p>Independent learning beyond the syllabus.</p>
+                </div>
+                <div class="sticky-note">
+                    <span class="sticky-kicker">Daily Fuel</span>
+                    <div class="sticky-val" id="tea-count-title">3 Cups of Tea ☕</div>
+                    <button type="button" class="mini-btn" id="tea-btn" style="margin-top:8px;background:#fcfaf3;">Pour a Cup +1</button>
+                </div>
+                <div class="sticky-note">
+                    <span class="sticky-kicker">Cohort</span>
+                    <div class="sticky-val">Class of 2027</div>
+                    <p id="batch-status-desc">Graduating in May 2027 (CBSE).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. NOW — TWO-TRACK ZINE SPREAD -->
+        <section id="current" class="section-block" data-scene="2">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">02 · Currently Focused On</span>
+                    <h2 class="chapter-title">What I’m doing <em>right now.</em></h2>
+                </div>
+                <p class="chapter-sub">Preparing seriously for NEET 2027 while keeping an honest, forward-looking plan for what comes next.</p>
+            </div>
+
+            <div class="now-split">
+                <div class="zine-card has-tape now-narrative loupe-item">
+                    <span class="uv-secret">UV NOTE: Consistency compounds every single day</span>
+                    <h3 class="now-heading">Preparing for NEET 2027 — with a clear eye on research.</h3>
+                    <p>
+                        Right now, my main focus is preparing for <strong>NEET 2027</strong> alongside my Class 12 CBSE studies in Physics, Chemistry, and Biology. Medicine is the path I am actively working toward, putting consistent effort into understanding concepts deeply rather than relying on rote memorization.
+                    </p>
+                    <p style="margin-bottom:0;">
+                        At the same time, I stay realistic about competitive entrance exams. If NEET 2027 unfortunately does not go my way, I will probably step away from NEET rather than repeating the cycle, and move into the <strong>research field</strong> instead — carrying the same curiosity for biology and physics into scientific discovery.
+                    </p>
+                </div>
+
+                <div class="zine-card grid-paper loupe-item">
+                    <span class="pin-dot" aria-hidden="true"></span>
+                    <div class="track-tabs" role="tablist" aria-label="Future paths">
+                        <button type="button" class="track-tab active" data-path="neet">01 · NEET 2027</button>
+                        <button type="button" class="track-tab" data-path="research">02 · Research Field</button>
+                    </div>
+
+                    <div class="focus-pane active" id="pane-neet">
+                        <h4 class="focus-pane-title">Primary Goal: Medicine &amp; NEET 2027</h4>
+                        <ul class="check-list">
+                            <li>Balancing Class 12 boards with dedicated NEET UG preparation.</li>
+                            <li>Focusing on conceptual clarity in Physics, Chemistry, and Biology.</li>
+                            <li>Aiming to combine clinical medicine with healthcare technology.</li>
+                        </ul>
+                    </div>
+
+                    <div class="focus-pane" id="pane-research">
+                        <h4 class="focus-pane-title">Alternative Path: Scientific Research</h4>
+                        <ul class="check-list">
+                            <li>If NEET 2027 isn’t successful, stepping away cleanly to pursue research.</li>
+                            <li>Interested in genetics, neurobiology, physiology, and biophysics.</li>
+                            <li>Channeling the same scientific curiosity into discovery and innovation.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. CURIOSITY LAB — SIX INTERACTIVE COLLAGE WORKBENCHES -->
+        <section id="interests" class="section-block" data-scene="3">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">03 · Interactive Lab</span>
+                    <h2 class="chapter-title">Six concepts I love <em>exploring.</em></h2>
+                </div>
+                <p class="chapter-sub">Hands-on simulations built right into the page — test each biological and physical mechanism below.</p>
+            </div>
+
+            <div class="lab-grid">
+                <!-- Plate 1: DNA Base-Pairing & mRNA Transcription -->
+                <article class="zine-card has-tape lab-plate loupe-item">
+                    <span class="uv-secret">UV NOTE: Chargaff's Rule: %A = %T and %C = %G</span>
+                    <div class="plate-meta"><span class="plate-badge">EXP. 01 · GENETICS</span><span class="plate-tag-right">MOLECULAR BIO</span></div>
+                    <h3 class="plate-title">DNA Base-Pairing &amp; Transcription</h3>
+                    <p class="plate-desc">In DNA, <strong>Adenine (A)</strong> pairs with <strong>Thymine (T)</strong> via 2 hydrogen bonds (<strong>═</strong>), and <strong>Cytosine (C)</strong> pairs with <strong>Guanine (G)</strong> via 3 hydrogen bonds (<strong>≡</strong>). Complete both codons, or switch templates anytime:</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="dna-prompt">3'→5' Template #1 · Pair base #1 (T)</span>
+                            <button type="button" class="mini-btn" id="dna-reset-btn" data-custom-sound="true">New Sequence ↻</button>
+                        </div>
+                        <div class="dna-codons" id="dna-grid"></div>
+                        <div class="base-btns">
+                            <button type="button" data-pick="A">Pair A</button>
+                            <button type="button" data-pick="T">Pair T</button>
+                            <button type="button" data-pick="C">Pair C</button>
+                            <button type="button" data-pick="G">Pair G</button>
+                        </div>
+                        <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                            <span style="font:600 9.5px var(--mono);color:var(--muted);">A═T (2 H-bonds) · C≡G (3 H-bonds)</span>
+                            <button type="button" class="mini-btn" id="dna-transcribe-btn" disabled data-custom-sound="true">Transcribe mRNA →</button>
+                        </div>
+                        <div class="mrna-strip" id="mrna-strip"></div>
+                    </div>
+
+                    <details class="note-toggle">
+                        <summary>Why do cells with identical DNA perform different functions?</summary>
+                        <p>Although every somatic cell shares the same genetic code, <strong>differential gene expression</strong> ensures that each cell activates only the specific genes required for its specialized role.</p>
+                    </details>
+                </article>
+
+                <!-- Plate 2: Antagonistic Muscle Action -->
+                <article class="zine-card has-tape lab-plate loupe-item">
+                    <span class="uv-secret">UV NOTE: Sliding Filament: Actin + Myosin + Ca²⁺</span>
+                    <div class="plate-meta"><span class="plate-badge" style="background:var(--blue);">EXP. 02 · BIOMECHANICS</span><span class="plate-tag-right">PHYSIOLOGY</span></div>
+                    <h3 class="plate-title">Antagonistic Muscle Action</h3>
+                    <p class="plate-desc">Skeletal muscles can only exert a pulling force, never a push, which is why they operate in antagonistic pairs. Bending the elbow requires the <strong>bicep to contract</strong> while the <strong>tricep relaxes</strong>.</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="arm-status">Flexion: 15% (Relaxed)</span>
+                            <span>Adjust slider to contract</span>
+                        </div>
+                        <div class="arm-stage">
+                            <svg class="arm-svg" viewBox="0 0 150 95" aria-hidden="true">
+                                <line x1="25" y1="55" x2="80" y2="55" stroke="rgba(20,19,17,0.28)" stroke-width="14" stroke-linecap="round"/>
+                                <ellipse id="bicep-svg" cx="52" cy="44" rx="18" ry="7" fill="#d9261c" stroke="#141311" stroke-width="1.5"/>
+                                <ellipse id="tricep-svg" cx="52" cy="64" rx="16" ry="5" fill="#164cb5" stroke="#141311" stroke-width="1.5" opacity="0.82"/>
+                                <g id="forearm-group" transform="rotate(-15 80 55)">
+                                    <line x1="80" y1="55" x2="130" y2="55" stroke="rgba(20,19,17,0.42)" stroke-width="11" stroke-linecap="round"/>
+                                    <circle cx="134" cy="55" r="8" fill="#f8cf1d" stroke="#141311" stroke-width="2"/>
+                                </g>
+                                <circle cx="80" cy="55" r="4.5" fill="#fcfaf3" stroke="#141311" stroke-width="2"/>
+                            </svg>
+                            <div class="muscle-controls">
+                                <div id="muscle-detail" style="font-weight:600;color:var(--ink);">Bicep: Relaxed · Tricep: Extended</div>
+                                <input type="range" min="10" max="100" value="15" class="muscle-slider" id="arm-slider" aria-label="Flex arm muscle">
+                            </div>
+                        </div>
+                    </div>
+
+                    <details class="note-toggle">
+                        <summary>What powers muscle contraction at the cellular level?</summary>
+                        <p>Molecules of <strong>ATP</strong> provide the energy while <strong>calcium ions</strong> released by nerve impulses enable actin and myosin filaments to slide past one another.</p>
+                    </details>
+                </article>
+
+                <!-- Plate 3: Hormonal Homeostasis -->
+                <article class="zine-card has-tape lab-plate loupe-item">
+                    <span class="uv-secret">UV NOTE: Pancreatic Beta Cells secrete Insulin</span>
+                    <div class="plate-meta"><span class="plate-badge">EXP. 03 · ENDOCRINOLOGY</span><span class="plate-tag-right">HOMEOSTASIS</span></div>
+                    <h3 class="plate-title">Hormonal Homeostasis</h3>
+                    <p class="plate-desc">The endocrine system maintains internal stability through chemical signaling, functioning much like a biological thermostat that restores balance whenever physiological levels shift.</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="snack-label">Blood Glucose: 90 mg/dL (Stable)</span>
+                            <button type="button" class="mini-btn" id="snack-btn">Simulate Meal</button>
+                        </div>
+                        <div class="balance-bar"><div class="balance-fill" id="snack-bar"></div></div>
+                    </div>
+
+                    <details class="note-toggle">
+                        <summary>How does negative feedback regulate blood glucose?</summary>
+                        <p>When blood glucose rises after a meal, the pancreas secretes <strong>insulin</strong>, prompting cells to absorb glucose until normal baseline levels are restored.</p>
+                    </details>
+                </article>
+
+                <!-- Plate 4: Synaptic Plasticity -->
+                <article class="zine-card has-tape lab-plate loupe-item">
+                    <span class="uv-secret">UV NOTE: Hebb's Law: LTP strengthens synapses</span>
+                    <div class="plate-meta"><span class="plate-badge" style="background:var(--blue);">EXP. 04 · NEUROSCIENCE</span><span class="plate-tag-right">PLASTICITY</span></div>
+                    <h3 class="plate-title">Synaptic Plasticity &amp; Memory</h3>
+                    <p class="plate-desc">Every time we practice a skill or solve a challenging problem, repeated electrical signaling physically reinforces the synaptic connections between neurons.</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="brain-label">Synaptic Strength: Baseline (Level 1)</span>
+                            <button type="button" class="mini-btn" id="brain-btn" data-custom-sound="true">Transmit Signal</button>
+                        </div>
+                        <div class="brain-nodes">
+                            <span class="brain-dot"></span>
+                            <span class="brain-wire" id="brain-wire"></span>
+                            <span class="brain-dot"></span>
+                        </div>
+                    </div>
+
+                    <details class="note-toggle">
+                        <summary>How does experience reshape neural pathways?</summary>
+                        <p><strong>Neuroplasticity</strong> allows the nervous system to strengthen frequently used synapses, making future signal transmission faster and more efficient.</p>
+                    </details>
+                </article>
+
+                <!-- Plate 5: Prism Dispersion & TIR Lab -->
+                <article class="zine-card has-tape lab-plate loupe-item">
+                    <span class="uv-secret">UV NOTE: Critical angle sin(θc) = 1 / n triggers TIR</span>
+                    <div class="plate-meta"><span class="plate-badge">EXP. 05 · RAY OPTICS</span><span class="plate-tag-right">DISPERSION &amp; TIR</span></div>
+                    <h3 class="plate-title">Prism Dispersion &amp; TIR Lab</h3>
+                    <p class="plate-desc">White light splits into a rainbow as each color bends differently through glass. Tune the angle, prism apex, or glass density — or push past the critical angle to trigger <strong>TIR (Total Internal Reflection)</strong>:</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="prism-readout">Material: Standard Glass</span>
+                            <div class="bpm-tabs" id="prism-media">
+                                <button type="button" class="micro-tab active" data-medium="standard">Standard</button>
+                                <button type="button" class="micro-tab" data-medium="dense">Dense</button>
+                                <button type="button" class="micro-tab" data-medium="crystal">Crystal</button>
+                            </div>
+                        </div>
+                        <div class="lab-canvas-box">
+                            <span class="canvas-badge" id="prism-status-badge">LIVE SPECTRUM · DISPERSION</span>
+                            <canvas id="prism-canvas"></canvas>
+                        </div>
+                        <div class="prism-ctrl-row">
+                            <div>
+                                <div class="slider-lbl"><span>Light Angle</span><b id="prism-inc-val">48°</b></div>
+                                <input type="range" min="25" max="78" value="48" class="muscle-slider" id="prism-slider" aria-label="Adjust light beam angle">
+                            </div>
+                            <div>
+                                <div class="slider-lbl"><span>Prism Apex</span><b id="prism-shape-val">60°</b></div>
+                                <input type="range" min="45" max="70" value="60" class="muscle-slider" id="prism-shape-slider" aria-label="Adjust prism top angle">
+                            </div>
+                        </div>
+                        <div class="readout-strip">
+                            <div class="readout-cell"><span>Red Bend</span><strong id="prism-red-dev">--°</strong></div>
+                            <div class="readout-cell"><span>Violet Bend</span><strong id="prism-vio-dev">--°</strong></div>
+                            <div class="readout-cell"><span>Spread / TIR</span><strong id="prism-spread">--°</strong></div>
+                        </div>
+                    </div>
+
+                    <details class="note-toggle">
+                        <summary>Why does violet bend more and reach TIR before red?</summary>
+                        <p><strong>Violet light</strong> has a shorter wavelength and experiences a slightly higher refractive index in glass than red light, so it bends more sharply and crosses the critical angle for <strong>TIR (Total Internal Reflection)</strong> earlier.</p>
+                    </details>
+                </article>
+
+                <!-- Plate 6: Cardiac Cycle & ECG Oscilloscope -->
+                <article class="zine-card has-tape lab-plate loupe-item">
+                    <span class="uv-secret">UV NOTE: SA Node = Natural Pacemaker (72 BPM)</span>
+                    <div class="plate-meta"><span class="plate-badge" style="background:var(--blue);">EXP. 06 · CARDIOLOGY</span><span class="plate-tag-right">OSCILLOSCOPE</span></div>
+                    <h3 class="plate-title">Cardiac Cycle &amp; ECG Oscilloscope</h3>
+                    <p class="plate-desc">Live Lead II P–QRS–T oscilloscope trace driven by sinoatrial (SA) node firing rates. Observe how sympathetic stimulation compresses the R–R interval and raises cardiac output:</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="ecg-status">Lead II · 72 BPM (Resting)</span>
+                            <div class="bpm-tabs" id="ecg-modes">
+                                <button type="button" class="micro-tab active" data-bpm="72" data-sv="70" data-mode="Resting">Resting</button>
+                                <button type="button" class="micro-tab" data-bpm="108" data-sv="78" data-mode="Exam Hall">Exam Hall</button>
+                                <button type="button" class="micro-tab" data-bpm="152" data-sv="105" data-mode="Sprinting">Sprinting</button>
+                            </div>
+                        </div>
+                        <div class="lab-canvas-box">
+                            <span class="canvas-badge" id="ecg-badge">LEAD II · 72 BPM · SINUS RHYTHM</span>
+                            <canvas id="ecg-canvas"></canvas>
+                        </div>
+                        <div class="readout-strip">
+                            <div class="readout-cell"><span>Heart Rate</span><strong id="ecg-hr">72 BPM</strong></div>
+                            <div class="readout-cell"><span>R–R Interval</span><strong id="ecg-rr">833 ms</strong></div>
+                            <div class="readout-cell"><span>Cardiac Out</span><strong id="ecg-co">5.0 L/min</strong></div>
+                        </div>
+                    </div>
+
+                    <details class="note-toggle">
+                        <summary>What does the central peak on an ECG represent?</summary>
+                        <p>The prominent central spike is the <strong>QRS complex</strong>, which records the electrical depolarization of the ventricles as they contract to pump blood.</p>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <!-- 05. ACADEMICS & QUICK-FIRE QUIZ -->
+        <section id="academics" class="section-block" data-scene="4">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">04 · Education &amp; Quiz</span>
+                    <h2 class="chapter-title">Academic <em>foundation.</em></h2>
+                </div>
+                <p class="chapter-sub">Connecting classroom theory and practical experiments with medicine, research, and technology.</p>
+            </div>
+
+            <div class="academics-split">
+                <div class="zine-card grid-paper loupe-item">
+                    <span class="pin-dot" aria-hidden="true"></span>
+                    <span class="uv-secret">UV NOTE: Thin Lens Formula: 1/f = 1/v - 1/u</span>
+                    <span class="plate-badge" id="school-badge-text">CLASS 12 (CBSE) · GRADUATING MAY 2027</span>
+                    <h3 class="school-name">Navyug International Public School</h3>
+                    <div class="subject-ledger">
+                        <div class="subject-cell"><b>P</b><span>Physics</span></div>
+                        <div class="subject-cell"><b>C</b><span>Chemistry</span></div>
+                        <div class="subject-cell"><b>B</b><span>Biology</span></div>
+                    </div>
+                    <p class="plate-desc" style="font-size:14.8px;" id="school-desc-text">
+                        Pursuing Senior Secondary education (Class 12, CBSE) in the Physics, Chemistry, and Biology (PCB) stream, with graduation scheduled for May 2027. I focus on connecting theoretical concepts and laboratory practicals with real-world applications in medicine, research, and healthcare technology.
+                    </p>
+                </div>
+
+                <div class="zine-card has-tape loupe-item">
+                    <div class="plate-meta"><span class="plate-badge" style="background:var(--blue);">60-SECOND CHALLENGE</span><span class="plate-tag-right">5 RANDOM QUESTIONS</span></div>
+                    <h3 class="plate-title">Biology &amp; Physics Quick-Fire Quiz</h3>
+                    <p class="plate-desc">Test your conceptual knowledge with five randomized questions from my core subjects.</p>
+
+                    <div class="play-box">
+                        <div class="play-head">
+                            <span id="quiz-progress">Question 1 of 5</span>
+                            <span id="quiz-score">Score: 0 / 5</span>
+                        </div>
+                        <div class="quiz-question" id="quiz-question">Loading question...</div>
+                        <div class="quiz-options" id="quiz-options"></div>
+                        <div class="quiz-foot">
+                            <span class="quiz-feedback" id="quiz-feedback">Select an answer above to begin.</span>
+                            <button type="button" class="mini-btn" id="quiz-next-btn" style="display:none;">Next Question →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06. STUDENT LEADERSHIP -->
+        <section id="leadership" class="section-block" data-scene="5">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">05 · Student Leadership</span>
+                    <h2 class="chapter-title">Leading by <em>example.</em></h2>
+                </div>
+                <p class="chapter-sub">Daily accountability, peer mentorship, and campus coordination since 11th grade.</p>
+            </div>
+
+            <div class="zine-card has-tape leadership-band loupe-item">
+                <div>
+                    <span class="plate-badge" style="background:var(--blue);" id="prefect-badge-text">AUGUST 2025 – PRESENT (SINCE 11TH GRADE)</span>
+                    <h3 class="leadership-title">School Prefect</h3>
+                    <p style="font:600 13.5px var(--mono);color:var(--muted);">Navyug International Public School</p>
+                </div>
+
+                <ol class="numbered-duties">
+                    <li><b>01</b><span>Assisting faculty and fellow students in maintaining campus discipline and coordinating daily school assemblies and events since 11th grade.</span></li>
+                    <li><b>02</b><span>Serving as an approachable peer mentor for students seeking guidance with academic or day-to-day school matters.</span></li>
+                    <li><b>03</b><span>Developing teamwork, patience, and accountability through consistent daily responsibility.</span></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 07. HONORS & MILESTONES -->
+        <section id="achievements" class="section-block" data-scene="6">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">06 · Honors &amp; Milestones</span>
+                    <h2 class="chapter-title">Effort, <em>made visible.</em></h2>
+                </div>
+                <p class="chapter-sub">Academic distinction alongside hands-on optical instrument building.</p>
+            </div>
+
+            <div class="milestones-split">
+                <div class="zine-card grid-paper loupe-item">
+                    <span class="pin-dot" aria-hidden="true"></span>
+                    <span class="uv-secret">UV NOTE: Consistency &amp; conceptual clarity</span>
+                    <span class="plate-badge">CBSE BOARD DISTINCTION</span>
+                    <div><div class="stat-giant">99%</div></div>
+                    <h3 class="plate-title">Class 10th Board Examinations</h3>
+                    <p class="plate-desc" style="font-size:14.5px;">
+                        Achieved a 99% score in the CBSE Class 10th Board Examinations, a milestone reflecting sustained dedication and conceptual clarity that inspired my pursuit of the life and physical sciences.
+                    </p>
+                </div>
+
+                <div class="zine-card has-tape loupe-item">
+                    <span class="uv-secret">UV NOTE: Optical alignment &amp; focal length</span>
+                    <div class="plate-meta"><span class="plate-badge" style="background:var(--blue);">2ND PRIZE · EXHIBITION</span><span class="plate-tag-right">HANDMADE OPTICS</span></div>
+                    <h3 class="plate-title">Basic Functional Optical Microscope</h3>
+                    <p class="plate-desc">
+                        Awarded Second Prize at the School Science &amp; Humanities Exhibition for designing and constructing a basic functional optical microscope using cardboard tubes and aligned convex lenses. Drag inside the eyepiece to pan the slide, switch objectives, and tune the focal plane:
+                    </p>
+
+                    <div class="microscope-lab">
+                        <div class="micro-toolbar">
+                            <div class="slide-tabs" id="slide-controls" role="group" aria-label="Select microscope slide">
+                                <button type="button" class="micro-tab active" data-slide="onion">Onion Peel</button>
+                                <button type="button" class="micro-tab" data-slide="stomata">Leaf Stomata</button>
+                                <button type="button" class="micro-tab" data-slide="pond">Pond Water</button>
+                            </div>
+                            <div class="zoom-tabs" id="zoom-controls" role="group" aria-label="Select lens magnification">
+                                <button type="button" class="micro-tab active" data-zoom="1">10× Lens</button>
+                                <button type="button" class="micro-tab" data-zoom="1.65">40× Lens</button>
+                                <button type="button" class="micro-tab" id="recenter-btn">Recenter</button>
+                            </div>
+                        </div>
+
+                        <div class="micro-stage-grid">
+                            <div class="eyepiece-wrap">
+                                <div class="eyepiece-housing" id="eyepiece-housing" aria-label="Draggable microscope eyepiece view" title="Drag to pan slide on mechanical stage">
+                                    <div class="eyepiece-stage" id="eyepiece-stage">
+                                        <svg id="specimen-svg" width="160" height="160" viewBox="0 0 120 120"></svg>
+                                    </div>
+                                </div>
+                                <span class="eyepiece-hint">DRAG EYEPIECE TO PAN STAGE</span>
+                            </div>
+
+                            <div>
+                                <div class="play-head" style="margin-bottom:6px;">
+                                    <span id="micro-slide-title">Onion Epidermal Cells</span>
+                                    <span id="micro-focus-status">SHARP FOCUS ✓</span>
+                                </div>
+                                <p id="micro-slide-desc" style="font-size:12.5px;color:var(--body);margin-bottom:10px;">
+                                    Rectangular cellulose cell walls stained with iodine, exposing prominent nuclei. Each specimen sits at its own focal depth.
+                                </p>
+                                <label for="focus-slider" class="slider-lbl">
+                                    <span>Coarse Focus Rack</span>
+                                    <b id="focus-val-label">68.0 mm</b>
+                                </label>
+                                <input type="range" min="10" max="100" value="68" id="focus-slider" class="muscle-slider">
+
+                                <label for="light-slider" class="slider-lbl" style="margin-top:8px;">
+                                    <span>Condenser Illumination</span>
+                                    <b id="light-val-label">100%</b>
+                                </label>
+                                <input type="range" min="35" max="135" value="100" id="light-slider" class="muscle-slider">
+
+                                <div class="readout-strip">
+                                    <div class="readout-cell"><span>Obj Dist (u)</span><strong id="micro-u">-18.3 mm</strong></div>
+                                    <div class="readout-cell"><span>Focal (f)</span><strong>15.0 mm</strong></div>
+                                    <div class="readout-cell"><span>Blur</span><strong id="micro-blur">0.0 px</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 08. CONNECT & VISITOR FEEDBACK -->
+        <section id="connect" class="section-block" data-scene="7">
+            <div class="chapter-head">
+                <div>
+                    <span class="chapter-tape-tag">07 · Get in Touch</span>
+                    <h2 class="chapter-title">Let’s <em>connect.</em></h2>
+                </div>
+                <p class="chapter-sub">Always glad to talk biology, physics, science projects, research, or healthcare technology.</p>
+            </div>
+
+            <div class="connect-split">
+                <div class="zine-card has-tape">
+                    <span class="plate-badge">VISITOR FEEDBACK</span>
+                    <h3 class="plate-title" style="margin-top:10px;">Which interactive module did you enjoy most?</h3>
+                    <div class="poll-grid" id="poll-grid">
+                        <button type="button" class="poll-btn" data-reply="Genetics is fascinating — it is remarkable how four nucleotide bases encode the blueprint for all living organisms.">DNA → mRNA Bench</button>
+                        <button type="button" class="poll-btn" data-reply="Seeing white light split through a prism, triggering TIR, and watching live heartbeat waveforms makes physics and physiology click immediately.">ECG &amp; Prism TIR Lab</button>
+                        <button type="button" class="poll-btn" data-reply="Thank you for trying the quick-fire science quiz! I hope you enjoyed the questions.">Science Quiz</button>
+                        <button type="button" class="poll-btn" data-reply="Building that basic functional optical microscope was a memorable project — observing cellular structures through a handmade instrument is surreal.">Basic Optical Microscope</button>
+                    </div>
+                    <p id="poll-reply" class="poll-reply-box"></p>
+                </div>
+
+                <a href="https://www.linkedin.com/in/shaswat-upadhyay-0b8280444" target="_blank" rel="noopener noreferrer" class="linkedin-monograph">
+                    <div class="linkedin-top">
+                        <div class="linkedin-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </div>
+                        <span class="linkedin-arrow">↗</span>
+                    </div>
+                    <div>
+                        <span style="display:inline-block;padding:3px 9px;background:#f8cf1d;color:#141311;font:700 10px var(--mono);letter-spacing:0.1em;margin-bottom:10px;">PROFESSIONAL NETWORK</span>
+                        <h3 style="font:400 30px/1.1 var(--brush);margin-bottom:8px;color:#fcfaf3;">Connect on LinkedIn</h3>
+                        <p style="font-size:14.2px;color:rgba(252,250,243,0.9);line-height:1.65;">Follow my academic milestones, science builds, and journey through Class of 2027.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Compact Lab Desk Dock -->
+    <aside class="lab-dock" aria-label="Interactive lab tools">
+        <span class="dock-label">Tools</span>
+        <button type="button" class="dock-tool" id="uv-tool" aria-pressed="false" title="Shine UV light over sections to reveal hidden formulas">UV Torch</button>
+        <button type="button" class="dock-tool" id="loupe-tool" aria-pressed="false" title="Magnify panels under your cursor">Loupe</button>
+    </aside>
+
+    <footer>
+        <span>© <span id="copyright-year">2026</span> Shaswat Upadhyay · Class of 2027 · Navyug International Public School</span>
+        <a href="#home" class="top-pill">Back to top ↑</a>
+    </footer>
+
+    <script>
+        /* ==========================================================================
+           EVERGREEN SELF-AGING ENGINE (MAY 2027 GRADUATION + DAILY FACT)
+           ========================================================================== */
+        (function initEvergreen() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const hour = now.getHours();
+            document.getElementById('copyright-year').textContent = String(Math.max(2026, year));
+
+            const timeGreeting = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+            const hasGraduatedMay2027 = now >= new Date(2027, 4, 2);
+
+            const heroGreetEl = document.getElementById('hero-greeting');
+            const batchStatusEl = document.getElementById('batch-status-desc');
+            const schoolBadgeEl = document.getElementById('school-badge-text');
+            const schoolDescEl = document.getElementById('school-desc-text');
+            const prefectBadgeEl = document.getElementById('prefect-badge-text');
+
+            if (hasGraduatedMay2027) {
+                heroGreetEl.textContent = `${timeGreeting} · Class of 2027 Graduate`;
+                batchStatusEl.textContent = 'Graduated in May 2027 (CBSE).';
+                schoolBadgeEl.textContent = 'SENIOR SECONDARY (CLASS 12, CBSE) · BATCH OF 2027';
+                schoolDescEl.textContent = 'Completed Senior Secondary education (Class 12, CBSE) in the Physics, Chemistry, and Biology (PCB) stream in May 2027, establishing a strong analytical foundation for medicine, research, and healthcare technology.';
+                prefectBadgeEl.textContent = '2025 – 2027 (11TH & 12TH GRADE)';
+            } else {
+                heroGreetEl.textContent = `${timeGreeting} · Class 12 · Class of 2027`;
+            }
+
+            const dailyFacts = [
+                'The human body produces approximately two million new red blood cells every single second.',
+                'If all the DNA in a single human body were uncoiled, it would stretch to Pluto and back.',
+                'Light takes approximately 8 minutes and 20 seconds to travel from the Sun to the Earth.',
+                'The human brain generates roughly 20 watts of electrical power while awake.',
+                'The human eye is capable of distinguishing approximately 10 million different colors.',
+                'Mitochondria possess their own circular DNA, inherited maternally across generations.',
+                'Myelinated nerve impulses in the human body can travel at speeds exceeding 100 meters per second.'
+            ];
+            const dayOfYear = Math.floor((now - new Date(year, 0, 0)) / 86400000);
+            document.getElementById('daily-fact-text').textContent = dailyFacts[dayOfYear % dailyFacts.length];
+        })();
+
+        /* ==========================================================================
+           0. BESPOKE TACTILE ZINE STUDIO AUDIO ENGINE
+              (Chunky Shutter Click + Paper/Paint Brush Sweep + Warm Lo-Fi Indie Chord)
+           ========================================================================== */
+        const safeStore = {
+            get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+            set(k, v) { try { localStorage.setItem(k, v); } catch {} }
+        };
+        let soundEnabled = safeStore.get('su_sound') !== 'false';
+        let audioCtx = null;
+        let masterBus = null;
+        let noiseBuffer = null;
+        let glideOsc = null;
+        let glideGain = null;
+        let glideStopTimer = null;
+        const soundToggleBtn = document.getElementById('sound-toggle');
+
+        function syncSoundButtonUI() {
+            soundToggleBtn.setAttribute('aria-pressed', String(soundEnabled));
+            soundToggleBtn.textContent = soundEnabled ? 'Sound: On' : 'Sound: Off';
+        }
+        syncSoundButtonUI();
+
+        function initAudioGraph() {
+            if (!soundEnabled) return null;
+            if (!audioCtx) {
+                const AC = window.AudioContext || window.webkitAudioContext;
+                if (!AC) return null;
+                audioCtx = new AC();
+                const comp = audioCtx.createDynamicsCompressor();
+                comp.threshold.value = -14;
+                comp.ratio.value = 3.5;
+                masterBus = audioCtx.createGain();
+                masterBus.gain.value = 0.9;
+                masterBus.connect(comp);
+                comp.connect(audioCtx.destination);
+
+                // Pre-generate 0.5s white noise buffer once for tactile paper/brush & click foley
+                const len = Math.floor(audioCtx.sampleRate * 0.5);
+                noiseBuffer = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+                const data = noiseBuffer.getChannelData(0);
+                for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+            return audioCtx;
+        }
+
+        ['touchstart', 'pointerdown', 'mousedown', 'click', 'keydown'].forEach(evt => {
+            window.addEventListener(evt, () => {
+                if (soundEnabled) initAudioGraph();
+            }, { capture: true, passive: true });
+        });
+
+        /* Warm filtered analog voice (Rhodes / Marimba pluck character) */
+        function playWarmVoice(ctxAudio, freq, type, duration, vol, delaySec = 0, cutoffStart = 2800, slideTo = null) {
+            try {
+                const t0 = ctxAudio.currentTime + delaySec;
+                const osc = ctxAudio.createOscillator();
+                const filter = ctxAudio.createBiquadFilter();
+                const gain = ctxAudio.createGain();
+
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, t0);
+                if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, t0 + duration);
+
+                filter.type = 'lowpass';
+                filter.Q.value = 1.2;
+                filter.frequency.setValueAtTime(cutoffStart, t0);
+                filter.frequency.exponentialRampToValueAtTime(Math.max(320, freq * 1.4), t0 + duration * 0.85);
+
+                gain.gain.setValueAtTime(0.0001, t0);
+                gain.gain.linearRampToValueAtTime(vol, t0 + 0.007);
+                gain.gain.exponentialRampToValueAtTime(0.0005, t0 + duration);
+
+                osc.connect(filter);
+                filter.connect(gain);
+                gain.connect(masterBus || ctxAudio.destination);
+                osc.start(t0);
+                osc.stop(t0 + duration + 0.03);
+            } catch {}
+        }
+
+        /* Tactile filtered noise burst (paper flip, paint brush sweep, or switch click) */
+        function playNoiseSweep(ctxAudio, fStart, fEnd, q, duration, vol, delaySec = 0) {
+            if (!noiseBuffer) return;
+            try {
+                const t0 = ctxAudio.currentTime + delaySec;
+                const src = ctxAudio.createBufferSource();
+                src.buffer = noiseBuffer;
+
+                const filter = ctxAudio.createBiquadFilter();
+                filter.type = 'bandpass';
+                filter.Q.value = q;
+                filter.frequency.setValueAtTime(fStart, t0);
+                filter.frequency.exponentialRampToValueAtTime(fEnd, t0 + duration);
+
+                const gain = ctxAudio.createGain();
+                gain.gain.setValueAtTime(0.0001, t0);
+                gain.gain.linearRampToValueAtTime(vol, t0 + Math.min(0.018, duration * 0.25));
+                gain.gain.exponentialRampToValueAtTime(0.0005, t0 + duration);
+
+                src.connect(filter);
+                filter.connect(gain);
+                gain.connect(masterBus || ctxAudio.destination);
+                src.start(t0);
+                src.stop(t0 + duration + 0.02);
+            } catch {}
+        }
+
+        function playTone(freq = 520, type = 'triangle', duration = 0.09, vol = 0.12, slideTo = null) {
+            const ctxAudio = initAudioGraph();
+            if (!ctxAudio) return;
+            const run = () => {
+                if (soundEnabled && ctxAudio.state === 'running') {
+                    playWarmVoice(ctxAudio, freq, type, duration, vol, 0, 2400, slideTo);
+                }
+            };
+            if (ctxAudio.state === 'running') run();
+            else ctxAudio.resume().then(run).catch(() => {});
+        }
+
+        /* Crisp tactile index-card / stamp click for buttons & navigation */
+        function playPaperTap(pitch = 620) {
+            const ctxAudio = initAudioGraph();
+            if (!ctxAudio) return;
+            const run = () => {
+                if (!soundEnabled) return;
+                playNoiseSweep(ctxAudio, 1800, 3600, 1.8, 0.026, 0.085, 0);
+                playWarmVoice(ctxAudio, pitch, 'triangle', 0.048, 0.075, 0, 1800, pitch * 0.72);
+            };
+            if (ctxAudio.state === 'running') run();
+            else ctxAudio.resume().then(run).catch(() => {});
+        }
+
+        /* Signature Zine Opening Sound:
+           1. Chunky tactile physical switch thock
+           2. Quick dry-brush paint / paper-flip sweep
+           3. Warm lo-fi indie electric-piano strum (Fmaj9 -> Cmaj9 groove) */
+        function playZineOpenSound() {
+            const ctxAudio = initAudioGraph();
+            if (!ctxAudio) return;
+            const run = () => {
+                if (!soundEnabled) return;
+                // 1. Physical tactile push-button clack + thump
+                playWarmVoice(ctxAudio, 155, 'triangle', 0.065, 0.22, 0, 600, 54);
+                playNoiseSweep(ctxAudio, 1400, 3200, 2.2, 0.032, 0.14, 0.002);
+
+                // 2. Crisp acrylic brush / zine page-flip whoosh
+                playNoiseSweep(ctxAudio, 580, 2900, 1.3, 0.22, 0.13, 0.03);
+
+                // 3. Warm indie Rhodes-style upward strum (C4 - G4 - B4 - D5 - E5 - G5)
+                const strum = [
+                    { f: 261.63, t: 0.05,  d: 1.05, v: 0.12 },
+                    { f: 392.00, t: 0.085, d: 0.98, v: 0.10 },
+                    { f: 493.88, t: 0.12,  d: 0.92, v: 0.095 },
+                    { f: 587.33, t: 0.155, d: 0.88, v: 0.09 },
+                    { f: 659.25, t: 0.19,  d: 0.85, v: 0.085 },
+                    { f: 783.99, t: 0.23,  d: 0.92, v: 0.08 }
+                ];
+                strum.forEach(n => {
+                    playWarmVoice(ctxAudio, n.f, 'triangle', n.d, n.v, n.t, 2600);
+                    playWarmVoice(ctxAudio, n.f * 2, 'sine', n.d * 0.45, n.v * 0.28, n.t, 3400);
+                });
+
+                // 4. Crisp final high marimba pop on the release
+                playWarmVoice(ctxAudio, 1046.50, 'sine', 0.42, 0.065, 0.29, 3200);
+            };
+            if (ctxAudio.state === 'running') run();
+            else ctxAudio.resume().then(run).catch(() => {});
+        }
+
+        /* Warm indie success flourish (DNA transcription, quiz finish) */
+        function playSuccessFlourish() {
+            const ctxAudio = initAudioGraph();
+            if (!ctxAudio) return;
+            const run = () => {
+                if (!soundEnabled) return;
+                const notes = [392.00, 493.88, 587.33, 783.99];
+                notes.forEach((f, i) => playWarmVoice(ctxAudio, f, 'triangle', 0.36, 0.095, i * 0.055, 2400));
+            };
+            if (ctxAudio.state === 'running') run();
+            else ctxAudio.resume().then(run).catch(() => {});
+        }
+
+        function playSliderGlide(percent, minFreq = 240, maxFreq = 620) {
+            const ctxAudio = initAudioGraph();
+            if (!ctxAudio) return;
+            const freq = minFreq + (Math.max(0, Math.min(100, percent)) / 100) * (maxFreq - minFreq);
+            const updateGlide = () => {
+                if (!soundEnabled || !ctxAudio) return;
+                try {
+                    const now = ctxAudio.currentTime;
+                    if (!glideOsc || !glideGain) {
+                        glideOsc = ctxAudio.createOscillator();
+                        const lp = ctxAudio.createBiquadFilter();
+                        lp.type = 'lowpass';
+                        lp.frequency.value = 950;
+                        glideGain = ctxAudio.createGain();
+                        glideOsc.type = 'triangle';
+                        glideOsc.frequency.setValueAtTime(freq, now);
+                        glideGain.gain.setValueAtTime(0.0001, now);
+                        glideOsc.connect(lp);
+                        lp.connect(glideGain);
+                        glideGain.connect(masterBus || ctxAudio.destination);
+                        glideOsc.start(now);
+                    }
+                    glideOsc.frequency.setTargetAtTime(freq, now, 0.018);
+                    glideGain.gain.cancelScheduledValues(now);
+                    glideGain.gain.setTargetAtTime(0.085, now, 0.014);
+                    clearTimeout(glideStopTimer);
+                    glideStopTimer = setTimeout(stopSliderGlide, 100);
+                } catch {}
+            };
+            if (ctxAudio.state === 'running') updateGlide();
+            else ctxAudio.resume().then(updateGlide).catch(() => {});
+        }
+
+        function stopSliderGlide() {
+            if (!audioCtx || !glideGain) return;
+            try {
+                const now = audioCtx.currentTime;
+                glideGain.gain.cancelScheduledValues(now);
+                glideGain.gain.setTargetAtTime(0.0001, now, 0.025);
+            } catch {}
+        }
+        window.addEventListener('pointerup', stopSliderGlide, { passive: true });
+        window.addEventListener('touchend', stopSliderGlide, { passive: true });
+
+        soundToggleBtn.addEventListener('click', () => {
+            soundEnabled = !soundEnabled;
+            safeStore.set('su_sound', String(soundEnabled));
+            syncSoundButtonUI();
+            if (!soundEnabled) stopSliderGlide();
+            else playPaperTap(740);
+        });
+
+        /* ==========================================================================
+           1. ZERO-LAG PRE-DECODED PAINT-STROKE BACKGROUNDS (NO innerHTML ON SCROLL)
+           ========================================================================== */
+        const bgStage = document.getElementById('bg-stage');
+        const portalBrushImg = document.getElementById('portal-brush-img');
+
+        function svgToDataUri(strokesMarkup) {
+            const svg = `<svg viewBox='0 0 1600 900' preserveAspectRatio='xMidYMid slice' xmlns='http://www.w3.org/2000/svg'>${strokesMarkup}</svg>`;
+            return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+        }
+
+        const sceneConfigs = [
+            {
+                name: '01 · Home',
+                strokes: `<g opacity='0.92'><path d='M-80 510 C320 450, 740 300, 1240 -80 L1410 -80 C940 310, 480 500, -80 595 Z' fill='#164cb5'/><path d='M-100 400 C360 440, 840 310, 1680 60 L1680 230 C960 400, 460 520, -100 490 Z' fill='#d9261c'/><path d='M300 540 C780 460, 1220 360, 1680 280 L1680 450 C1200 500, 760 570, 260 605 Z' fill='#164cb5'/><path d='M560 520 C960 560, 1320 680, 1680 880 L1520 960 C1180 730, 880 600, 520 570 Z' fill='#d9261c'/><path d='M760 595 C1060 700, 1300 820, 1480 960 L1360 960 C1190 830, 970 710, 710 625 Z' fill='#164cb5'/><path d='M-40 350 Q520 390 1120 70' fill='none' stroke='#d9261c' stroke-width='10' stroke-linecap='round' stroke-dasharray='160 16 70 14'/><path d='M80 630 Q720 490 1580 540' fill='none' stroke='#164cb5' stroke-width='8' stroke-linecap='round' stroke-dasharray='200 18 85 16'/><circle cx='1440' cy='140' r='10' fill='#164cb5'/><circle cx='1510' cy='490' r='12' fill='#d9261c'/><circle cx='620' cy='790' r='7' fill='#164cb5'/></g>`
+            },
+            {
+                name: '02 · About',
+                strokes: `<g opacity='0.82'><path d='M-80 120 C420 200, 920 140, 1680 -40 L1680 110 C940 260, 420 310, -80 240 Z' fill='#164cb5'/><path d='M-80 720 C460 660, 1020 560, 1680 690 L1680 860 C1020 710, 460 780, -80 840 Z' fill='#d9261c'/><path d='M980 -60 C1160 260, 1340 520, 1660 840 L1520 920 C1220 590, 1040 310, 860 -60 Z' fill='#f8cf1d' opacity='0.55'/><path d='M-20 270 Q580 280 1540 130' fill='none' stroke='#d9261c' stroke-width='9' stroke-linecap='round' stroke-dasharray='180 18 75 12'/><circle cx='1320' cy='240' r='9' fill='#d9261c'/><circle cx='240' cy='660' r='8' fill='#164cb5'/></g>`
+            },
+            {
+                name: '03 · Now',
+                strokes: `<g opacity='0.82'><path d='M-80 840 C380 560, 880 340, 1680 140 L1680 310 C920 480, 440 680, 60 940 Z' fill='#d9261c'/><path d='M-80 680 C440 480, 960 280, 1680 -20 L1680 120 C980 390, 460 580, -80 790 Z' fill='#164cb5'/><path d='M120 880 Q820 520 1620 420' fill='none' stroke='#164cb5' stroke-width='10' stroke-linecap='round' stroke-dasharray='190 16 70 14'/><circle cx='1380' cy='480' r='10' fill='#d9261c'/><circle cx='310' cy='240' r='8' fill='#164cb5'/></g>`
+            },
+            {
+                name: '04 · Curiosity',
+                strokes: `<g opacity='0.78'><path d='M-100 180 C360 60, 860 120, 1680 290 L1680 430 C860 250, 360 190, -100 310 Z' fill='#164cb5'/><path d='M-100 660 C420 790, 960 720, 1680 540 L1680 680 C960 850, 420 910, -100 790 Z' fill='#d9261c'/><path d='M-60 440 Q760 520 1660 360' fill='none' stroke='#f8cf1d' stroke-width='18' stroke-linecap='round' opacity='0.58'/><circle cx='1460' cy='180' r='11' fill='#d9261c'/><circle cx='160' cy='540' r='9' fill='#164cb5'/></g>`
+            },
+            {
+                name: '05 · Academics',
+                strokes: `<g opacity='0.82'><path d='M-80 -40 C420 260, 940 520, 1680 720 L1680 880 C920 660, 380 390, -80 120 Z' fill='#164cb5'/><path d='M240 -60 C720 220, 1180 440, 1680 560 L1680 690 C1140 560, 660 320, 120 -60 Z' fill='#d9261c'/><path d='M-60 740 Q520 680 1280 860' fill='none' stroke='#d9261c' stroke-width='9' stroke-linecap='round' stroke-dasharray='150 18 65 14'/><circle cx='1480' cy='240' r='10' fill='#164cb5'/><circle cx='240' cy='620' r='9' fill='#d9261c'/></g>`
+            },
+            {
+                name: '06 · Leadership',
+                strokes: `<g opacity='0.82'><path d='M-80 340 C460 290, 1020 340, 1680 260 L1680 410 C1020 480, 460 430, -80 480 Z' fill='#d9261c'/><path d='M-80 490 C480 440, 1040 520, 1680 440 L1680 570 C1040 650, 480 570, -80 610 Z' fill='#164cb5'/><path d='M-40 280 Q800 220 1640 210' fill='none' stroke='#f8cf1d' stroke-width='14' stroke-linecap='round' opacity='0.68'/><circle cx='1360' cy='680' r='10' fill='#164cb5'/><circle cx='280' cy='180' r='9' fill='#d9261c'/></g>`
+            },
+            {
+                name: '07 · Milestones',
+                strokes: `<g opacity='0.84'><path d='M-80 760 C380 520, 880 280, 1460 -80 L1640 -80 C1020 330, 500 590, 20 920 Z' fill='#d9261c'/><path d='M180 940 C660 660, 1140 440, 1680 240 L1680 410 C1180 590, 720 790, 340 960 Z' fill='#164cb5'/><path d='M-60 220 C420 260, 820 180, 1280 20 L1240 120 C780 270, 380 340, -60 300 Z' fill='#f8cf1d' opacity='0.6'/><circle cx='1480' cy='660' r='11' fill='#d9261c'/><circle cx='210' cy='480' r='9' fill='#164cb5'/></g>`
+            },
+            {
+                name: '08 · Connect',
+                strokes: `<g opacity='0.86'><path d='M-80 520 C360 460, 820 320, 1340 -80 L1520 -80 C980 340, 480 520, -80 610 Z' fill='#164cb5'/><path d='M-80 380 C440 450, 960 440, 1680 280 L1680 450 C960 580, 440 580, -80 500 Z' fill='#d9261c'/><path d='M640 560 C1020 620, 1320 740, 1680 920 L1520 960 C1220 790, 940 680, 580 610 Z' fill='#164cb5'/><circle cx='1460' cy='170' r='10' fill='#d9261c'/><circle cx='260' cy='760' r='9' fill='#164cb5'/></g>`
+            }
+        ];
+
+        /* Mount & pre-decode all 8 paint layers ONCE at startup — zero DOM work during scroll */
+        const paintLayers = sceneConfigs.map((cfg, idx) => {
+            const uri = svgToDataUri(cfg.strokes);
+            if (idx === 0) portalBrushImg.src = uri;
+            const img = document.createElement('img');
+            img.className = 'bg-paint-img' + (idx === 0 ? ' active' : '');
+            img.alt = '';
+            img.decoding = 'async';
+            img.src = uri;
+            bgStage.insertBefore(img, bgStage.firstChild);
+            if (img.decode) img.decode().catch(() => {});
+            return img;
+        });
+
+        let currentScene = 0;
+        let fadeCleanupTimer = null;
+
+        function crossfadeBackground(idx) {
+            const prevIdx = currentScene;
+            paintLayers.forEach((img, i) => {
+                if (i === idx) {
+                    img.classList.add('active');
+                    img.classList.remove('fading');
+                } else if (i === prevIdx) {
+                    img.classList.remove('active');
+                    img.classList.add('fading');
+                } else {
+                    img.classList.remove('active', 'fading');
+                }
+            });
+            clearTimeout(fadeCleanupTimer);
+            fadeCleanupTimer = setTimeout(() => {
+                paintLayers.forEach(img => img.classList.remove('fading'));
+            }, 600);
+        }
+
+        /* Zine Paper vs Dark Ink Toggle */
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeMeta = document.querySelector('meta[name="theme-color"]');
+        if (safeStore.get('su_zine_dark') === 'true') {
+            document.body.classList.add('dark-mode');
+            themeToggleBtn.setAttribute('aria-pressed', 'true');
+            themeToggleBtn.textContent = 'Paper';
+            if (themeMeta) themeMeta.content = '#121110';
+        }
+        themeToggleBtn.addEventListener('click', () => {
+            const isDark = document.body.classList.toggle('dark-mode');
+            safeStore.set('su_zine_dark', String(isDark));
+            themeToggleBtn.setAttribute('aria-pressed', String(isDark));
+            themeToggleBtn.textContent = isDark ? 'Paper' : 'Dark';
+            if (themeMeta) themeMeta.content = isDark ? '#121110' : '#f5f1e6';
+            playPaperTap(isDark ? 480 : 660);
+        });
+
+        /* Two-Track Outlook Switcher (NEET 2027 / Research Field) */
+        document.querySelectorAll('[data-path]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.dataset.path;
+                document.querySelectorAll('[data-path]').forEach(b => b.classList.toggle('active', b === btn));
+                document.querySelectorAll('.focus-pane').forEach(p => p.classList.toggle('active', p.id === `pane-${target}`));
+                cacheSectionOffsets();
+            });
+        });
+
+        /* ==========================================================================
+           2. ULTRA-SMOOTH SPRITE-CACHED STAR RAIN + ZERO-JANK PORTAL OPEN
+           ========================================================================== */
+        const starCanvas = document.getElementById('star-rain-canvas');
+        const sCtx = starCanvas.getContext('2d', { alpha: true });
+
+        /* Pre-bake crisp colored 4-point star sprites onto tiny 32x32 offscreen canvases ONCE */
+        const starPalette = ['#f8cf1d', '#d9261c', '#164cb5', '#141311', '#ffdf4d'];
+        const starSprites = starPalette.map(color => {
+            const c = document.createElement('canvas');
+            c.width = 32;
+            c.height = 32;
+            const ctx = c.getContext('2d');
+            ctx.fillStyle = color;
+            ctx.translate(16, 16);
+            ctx.beginPath();
+            for (let i = 0; i < 8; i++) {
+                const r = i % 2 === 0 ? 14 : 4.2;
+                const a = (i * Math.PI) / 4;
+                const px = Math.cos(a) * r;
+                const py = Math.sin(a) * r;
+                if (i === 0) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+            }
+            ctx.closePath();
+            ctx.fill();
+            return c;
+        });
+
+        function launchStarRain() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            const w = window.innerWidth;
+            const h = window.innerHeight;
+            starCanvas.width = Math.round(w * dpr);
+            starCanvas.height = Math.round(h * dpr);
+            starCanvas.style.display = 'block';
+            sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const count = w < 600 ? 64 : 92;
+            const stars = [];
+            for (let i = 0; i < count; i++) {
+                const isStreak = i % 7 === 0;
+                const colorIdx = i % starPalette.length;
+                stars.push({
+                    x: Math.random() * (w + 160) - 80,
+                    y: -Math.random() * h * 0.85 - 16,
+                    vx: (Math.random() - 0.35) * (isStreak ? 96 : 38),
+                    vy: (isStreak ? 470 : 210) + Math.random() * 230,
+                    size: isStreak ? 13 + Math.random() * 7 : 8 + Math.random() * 11,
+                    twinklePhase: Math.random() * 6.28,
+                    twinkleSpeed: 6 + Math.random() * 7,
+                    colorIdx,
+                    color: starPalette[colorIdx],
+                    isStreak
+                });
+            }
+
+            const startTime = performance.now();
+            const durationMs = 2650;
+            let prevTime = startTime;
+
+            function tickStars(now) {
+                const elapsed = now - startTime;
+                const dt = Math.min(0.04, (now - prevTime) / 1000);
+                prevTime = now;
+                sCtx.clearRect(0, 0, w, h);
+
+                const globalFade = elapsed > 1800 ? Math.max(0, 1 - (elapsed - 1800) / (durationMs - 1800)) : 1;
+                let anyVisible = false;
+
+                for (let i = 0; i < stars.length; i++) {
+                    const st = stars[i];
+                    st.x += st.vx * dt;
+                    st.y += st.vy * dt;
+                    st.vy += 45 * dt;
+
+                    if (st.y > h + 30) continue;
+                    anyVisible = true;
+                    if (st.y < -28) continue;
+
+                    const twinkle = 0.68 + 0.32 * Math.sin(elapsed * 0.001 * st.twinkleSpeed + st.twinklePhase);
+                    const alpha = twinkle * globalFade;
+
+                    if (st.isStreak) {
+                        sCtx.strokeStyle = st.color;
+                        sCtx.globalAlpha = alpha * 0.55;
+                        sCtx.lineWidth = 2.2;
+                        sCtx.beginPath();
+                        sCtx.moveTo(st.x, st.y);
+                        sCtx.lineTo(st.x - st.vx * 0.06, st.y - st.vy * 0.06);
+                        sCtx.stroke();
+                    }
+
+                    sCtx.globalAlpha = alpha;
+                    const half = st.size * 0.5;
+                    sCtx.drawImage(starSprites[st.colorIdx], st.x - half, st.y - half, st.size, st.size);
+                }
+                sCtx.globalAlpha = 1;
+
+                if (elapsed < durationMs && anyVisible) {
+                    requestAnimationFrame(tickStars);
+                } else {
+                    sCtx.clearRect(0, 0, w, h);
+                    starCanvas.style.display = 'none';
+                }
+            }
+            requestAnimationFrame(tickStars);
+        }
+
+        const portalOverlay = document.getElementById('portal-overlay');
+        const portalBtn = document.getElementById('portal-btn');
+        const shutterAssembly = document.getElementById('shutter-assembly');
+        let portalUnlocked = false;
+
+        function unlockExperience() {
+            if (portalUnlocked) return;
+            portalUnlocked = true;
+            portalBtn.classList.add('pressed');
+            shutterAssembly.classList.add('fired');
+            playZineOpenSound();
+            launchStarRain();
+
+            // Wait 110ms for physical push feel, then pure GPU opacity/translate fade
+            setTimeout(() => {
+                portalOverlay.classList.add('unlocked');
+            }, 110);
+
+            // Unlock scroll & remove portal ONLY after transition finishes (zero mid-fade reflow!)
+            setTimeout(() => {
+                portalOverlay.style.display = 'none';
+                document.body.classList.remove('locked');
+                cacheSectionOffsets();
+                drawPrismBench();
+                syncEcgLoopState();
+            }, 620);
+        }
+
+        portalBtn.addEventListener('click', unlockExperience);
+
+        /* ==========================================================================
+           3. UV SPOTLIGHT, OPTICAL LOUPE & TACTILE CLICK FOLEY
+           ========================================================================== */
+        const uvTool = document.getElementById('uv-tool');
+        const loupeTool = document.getElementById('loupe-tool');
+        const uvSecrets = [...document.querySelectorAll('.uv-secret')];
+
+        function updateUvSpotlight(clientX, clientY) {
+            document.documentElement.style.setProperty('--uv-x', `${clientX}px`);
+            document.documentElement.style.setProperty('--uv-y', `${clientY}px`);
+            uvSecrets.forEach(sec => {
+                const r = sec.getBoundingClientRect();
+                const dist = Math.hypot(clientX - (r.left + r.width / 2), clientY - (r.top + r.height / 2));
+                sec.classList.toggle('uv-lit', dist < 175);
+            });
+        }
+
+        let currentLoupeItem = null;
+        function updateLoupeMagnifier(clientX, clientY) {
+            document.documentElement.style.setProperty('--uv-x', `${clientX}px`);
+            document.documentElement.style.setProperty('--uv-y', `${clientY}px`);
+            const el = document.elementFromPoint(clientX, clientY);
+            const item = el ? el.closest('.loupe-item') : null;
+            if (currentLoupeItem && currentLoupeItem !== item) {
+                currentLoupeItem.classList.remove('loupe-target');
+                currentLoupeItem.style.transformOrigin = '';
+            }
+            if (item) {
+                const rect = item.getBoundingClientRect();
+                item.style.transformOrigin = `${(((clientX - rect.left) / rect.width) * 100).toFixed(1)}% ${(((clientY - rect.top) / rect.height) * 100).toFixed(1)}%`;
+                item.classList.add('loupe-target');
+                currentLoupeItem = item;
+            } else {
+                currentLoupeItem = null;
+            }
+        }
+
+        uvTool.addEventListener('click', () => {
+            const on = document.body.classList.toggle('uv-active');
+            uvTool.setAttribute('aria-pressed', String(on));
+            if (on) updateUvSpotlight(window.innerWidth / 2, window.innerHeight / 2);
+            else uvSecrets.forEach(s => s.classList.remove('uv-lit'));
+        });
+
+        loupeTool.addEventListener('click', () => {
+            const on = document.body.classList.toggle('loupe-active');
+            loupeTool.setAttribute('aria-pressed', String(on));
+            if (on) {
+                updateLoupeMagnifier(window.innerWidth / 2, window.innerHeight / 2);
+            } else if (currentLoupeItem) {
+                currentLoupeItem.classList.remove('loupe-target');
+                currentLoupeItem.style.transformOrigin = '';
+                currentLoupeItem = null;
+            }
+        });
+
+        window.addEventListener('pointermove', e => {
+            if (document.body.classList.contains('uv-active')) updateUvSpotlight(e.clientX, e.clientY);
+            if (document.body.classList.contains('loupe-active')) updateLoupeMagnifier(e.clientX, e.clientY);
+        }, { passive: true });
+
+        document.addEventListener('click', e => {
+            const interactive = e.target.closest('button, .btn, .nav-link, summary');
+            if (interactive && !interactive.hasAttribute('data-custom-sound')) {
+                playPaperTap(interactive.classList.contains('nav-link') ? 700 : 580);
+            }
+        });
+
+        /* ==========================================================================
+           4. CACHED-OFFSET SCROLL ENGINE (8 SECTIONS — ZERO-LAG OPACITY SWAP)
+           ========================================================================== */
+        const sections = [...document.querySelectorAll('.section-block')];
+        const navLinks = [...document.querySelectorAll('.nav-link')];
+        const scenePill = document.getElementById('scene-pill');
+        const scrollBar = document.getElementById('scroll-bar');
+        let sectionTops = [];
+        let docMaxScroll = 1;
+        let navLockUntil = 0;
+
+        function cacheSectionOffsets() {
+            const sy = window.scrollY;
+            sectionTops = sections.map(sec => sec.getBoundingClientRect().top + sy);
+            docMaxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        }
+        cacheSectionOffsets();
+        window.addEventListener('resize', () => {
+            cacheSectionOffsets();
+            resizeEcgCanvas();
+            drawPrismBench();
+        }, { passive: true });
+        window.addEventListener('load', () => {
+            cacheSectionOffsets();
+            resizeEcgCanvas();
+            drawPrismBench();
+        });
+        document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', cacheSectionOffsets));
+
+        function applyScene(idx) {
+            if (idx < 0 || idx >= sceneConfigs.length || idx === currentScene) return;
+            crossfadeBackground(idx);
+            currentScene = idx;
+            document.body.dataset.scene = String(idx);
+            scenePill.textContent = sceneConfigs[idx].name;
+            for (let i = 0; i < navLinks.length; i++) {
+                navLinks[i].classList.toggle('active', i === idx);
+            }
+        }
+
+        function onScrollTick() {
+            const sy = window.scrollY;
+            scrollBar.style.transform = `scaleX(${Math.min(1, Math.max(0.02, sy / docMaxScroll)).toFixed(3)})`;
+            if (performance.now() < navLockUntil) return;
+            if (sy >= docMaxScroll - 30) { applyScene(sections.length - 1); return; }
+            const probeY = sy + window.innerHeight * 0.36;
+            let activeIdx = 0;
+            for (let i = sectionTops.length - 1; i >= 0; i--) {
+                if (probeY >= sectionTops[i]) { activeIdx = i; break; }
+            }
+            applyScene(activeIdx);
+        }
+
+        let scrollScheduled = false;
+        window.addEventListener('scroll', () => {
+            if (!scrollScheduled) {
+                scrollScheduled = true;
+                requestAnimationFrame(() => { onScrollTick(); scrollScheduled = false; });
+            }
+        }, { passive: true });
+
+        const menuBtn = document.getElementById('menu-btn');
+        const navBoxLinks = document.getElementById('nav-links');
+        menuBtn.addEventListener('click', () => {
+            const open = navBoxLinks.classList.toggle('open');
+            menuBtn.setAttribute('aria-expanded', String(open));
+            menuBtn.textContent = open ? 'Close' : 'Menu';
+        });
+        navLinks.forEach((link, idx) => {
+            link.addEventListener('click', () => {
+                navBoxLinks.classList.remove('open');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.textContent = 'Menu';
+                navLockUntil = performance.now() + 650;
+                applyScene(idx);
+            });
+        });
+
+        /* ==========================================================================
+           5. DNA REPLICATION & mRNA TRANSCRIPTION BENCH (NEW SEQUENCE ANYTIME)
+           ========================================================================== */
+        const dnaComp = { A: 'T', T: 'A', C: 'G', G: 'C' };
+        const mrnaComp = { A: 'U', T: 'A', C: 'G', G: 'C' };
+        const codonTable = {
+            AUG: 'Methionine (Start)', UGG: 'Tryptophan', UUU: 'Phenylalanine', UUC: 'Phenylalanine',
+            UUA: 'Leucine', UUG: 'Leucine', CUU: 'Leucine', CUC: 'Leucine', CUA: 'Leucine', CUG: 'Leucine',
+            AUU: 'Isoleucine', AUC: 'Isoleucine', AUA: 'Isoleucine', GUU: 'Valine', GUC: 'Valine', GUA: 'Valine', GUG: 'Valine',
+            UCU: 'Serine', UCC: 'Serine', UCA: 'Serine', UCG: 'Serine', AGU: 'Serine', AGC: 'Serine',
+            CCU: 'Proline', CCC: 'Proline', CCA: 'Proline', CCG: 'Proline', ACU: 'Threonine', ACC: 'Threonine', ACA: 'Threonine', ACG: 'Threonine',
+            GCU: 'Alanine', GCC: 'Alanine', GCA: 'Alanine', GCG: 'Alanine', UAU: 'Tyrosine', UAC: 'Tyrosine',
+            CAU: 'Histidine', CAC: 'Histidine', CAA: 'Glutamine', CAG: 'Glutamine', AAU: 'Asparagine', AAC: 'Asparagine',
+            AAA: 'Lysine', AAG: 'Lysine', GAU: 'Aspartate', GAC: 'Aspartate', GAA: 'Glutamate', GAG: 'Glutamate',
+            UGU: 'Cysteine', UGC: 'Cysteine', CGU: 'Arginine', CGC: 'Arginine', CGA: 'Arginine', CGG: 'Arginine', AGA: 'Arginine', AGG: 'Arginine',
+            GGU: 'Glycine', GGC: 'Glycine', GGA: 'Glycine', GGG: 'Glycine', UAA: 'Stop Codon', UAG: 'Stop Codon', UGA: 'Stop Codon'
+        };
+
+        const dnaPresets = [
+            ['T', 'A', 'C', 'G', 'G', 'A'], ['G', 'G', 'A', 'C', 'A', 'T'], ['C', 'G', 'T', 'T', 'A', 'G'],
+            ['A', 'A', 'G', 'C', 'C', 'A'], ['T', 'T', 'C', 'G', 'C', 'T'], ['C', 'A', 'A', 'T', 'G', 'G'],
+            ['G', 'A', 'C', 'T', 'T', 'A'], ['A', 'T', 'G', 'G', 'C', 'C'], ['T', 'A', 'C', 'A', 'G', 'C'],
+            ['C', 'T', 'G', 'A', 'A', 'T'], ['G', 'C', 'A', 'T', 'C', 'G'], ['A', 'C', 'C', 'G', 'A', 'A']
+        ];
+        let presetIdx = 0;
+        let templateStrand = [...dnaPresets[0]];
+        let userMatches = [];
+        let activeSlot = 0;
+        let dnaWrongTimer = null;
+
+        const dnaGrid = document.getElementById('dna-grid');
+        const dnaPrompt = document.getElementById('dna-prompt');
+        const transcribeBtn = document.getElementById('dna-transcribe-btn');
+        const mrnaStrip = document.getElementById('mrna-strip');
+
+        function renderDnaGame() {
+            dnaGrid.innerHTML = '';
+            templateStrand.forEach((topBase, idx) => {
+                const matched = userMatches[idx];
+                const bond = matched ? ((topBase === 'A' || topBase === 'T') ? '═' : '≡') : '·';
+                const slot = document.createElement('div');
+                slot.className = 'dna-slot' + (idx === activeSlot ? ' current' : '') + (matched ? ' matched' : '');
+                slot.innerHTML = `<span class="dna-top">${topBase}</span><span class="dna-bond">${bond}</span><span class="dna-bot">${matched || '?'}</span>`;
+                dnaGrid.appendChild(slot);
+            });
+            if (activeSlot < templateStrand.length) {
+                dnaPrompt.textContent = `3'→5' Template #${presetIdx + 1} · Pair base #${activeSlot + 1} (${templateStrand[activeSlot]})`;
+                transcribeBtn.disabled = true;
+            } else {
+                dnaPrompt.textContent = 'Double Helix Complete · Ready to Transcribe ✓';
+                transcribeBtn.disabled = false;
+            }
+        }
+
+        /* Warm pentatonic marimba scale for base pairing */
+        const dnaNotes = [523.25, 587.33, 659.25, 783.99, 880.00, 1046.50];
+        document.querySelectorAll('.base-btns button').forEach(btn => {
+            btn.setAttribute('data-custom-sound', 'true');
+            btn.addEventListener('click', () => {
+                if (activeSlot >= templateStrand.length) return;
+                const picked = btn.dataset.pick;
+                const needed = dnaComp[templateStrand[activeSlot]];
+                if (picked === needed) {
+                    playTone(dnaNotes[activeSlot] || 660, 'triangle', 0.16, 0.12);
+                    userMatches[activeSlot] = picked;
+                    activeSlot++;
+                    renderDnaGame();
+                } else {
+                    playTone(175, 'sawtooth', 0.13, 0.08, 125);
+                    const currentEl = dnaGrid.children[activeSlot];
+                    if (currentEl) {
+                        currentEl.classList.add('wrong');
+                        clearTimeout(dnaWrongTimer);
+                        dnaWrongTimer = setTimeout(() => currentEl.classList.remove('wrong'), 420);
+                    }
+                    dnaPrompt.textContent = `Mismatch: ${templateStrand[activeSlot]} pairs with ${needed} (Chargaff's rule).`;
+                }
+            });
+        });
+
+        transcribeBtn.addEventListener('click', () => {
+            const mrna = templateStrand.map(b => mrnaComp[b]);
+            const c1 = mrna.slice(0, 3).join('');
+            const c2 = mrna.slice(3, 6).join('');
+            mrnaStrip.innerHTML = `5'→3' mRNA: <span>${c1} — ${c2}</span><br>Peptide: <span>${codonTable[c1]}</span> → <span>${codonTable[c2]}</span>`;
+            mrnaStrip.classList.add('visible');
+            playSuccessFlourish();
+            cacheSectionOffsets();
+        });
+
+        document.getElementById('dna-reset-btn').addEventListener('click', () => {
+            clearTimeout(dnaWrongTimer);
+            presetIdx = (presetIdx + 1) % dnaPresets.length;
+            templateStrand = [...dnaPresets[presetIdx]];
+            userMatches = [];
+            activeSlot = 0;
+            mrnaStrip.classList.remove('visible');
+            mrnaStrip.innerHTML = '';
+            renderDnaGame();
+            dnaGrid.classList.remove('refreshed');
+            void dnaGrid.offsetWidth;
+            dnaGrid.classList.add('refreshed');
+            playPaperTap(760);
+            cacheSectionOffsets();
+        });
+        renderDnaGame();
+
+        /* ==========================================================================
+           6. REALISTIC PRISM DISPERSION & TIR LAB
+           ========================================================================== */
+        const prismCanvas = document.getElementById('prism-canvas');
+        const pCtx = prismCanvas.getContext('2d');
+        const prismSlider = document.getElementById('prism-slider');
+        const prismApexSlider = document.getElementById('prism-shape-slider');
+        const prismReadout = document.getElementById('prism-readout');
+        const prismStatusBadge = document.getElementById('prism-status-badge');
+
+        const opticalMedia = {
+            standard: { name: 'Standard Glass', A: 1.5046, B: 0.00420 },
+            dense:    { name: 'Dense Glass',    A: 1.5940, B: 0.00890 },
+            crystal:  { name: 'Heavy Crystal',  A: 1.6890, B: 0.01350 }
+        };
+        let activeMedium = 'standard';
+
+        const spectralBands = [
+            { nm: 656, color: '#ff3b30' }, { nm: 635, color: '#ff5722' }, { nm: 615, color: '#ff7b00' },
+            { nm: 598, color: '#ffa200' }, { nm: 582, color: '#ffc800' }, { nm: 565, color: '#e5e500' },
+            { nm: 545, color: '#9ee823' }, { nm: 525, color: '#4cd964' }, { nm: 505, color: '#1ed6a0' },
+            { nm: 488, color: '#00d2ff' }, { nm: 470, color: '#249eff' }, { nm: 452, color: '#3b6bff' },
+            { nm: 436, color: '#5844ff' }, { nm: 420, color: '#8238f5' }, { nm: 405, color: '#a82be2' }
+        ];
+
+        function rayIntersectSegment(px, py, dx, dy, ax, ay, bx, by) {
+            const sx = bx - ax, sy = by - ay;
+            const denom = dx * sy - dy * sx;
+            if (Math.abs(denom) < 1e-6) return null;
+            const t = ((ax - px) * sy - (ay - py) * sx) / denom;
+            const u = ((ax - px) * dy - (ay - py) * dx) / denom;
+            if (t > 0.5 && u >= -0.02 && u <= 1.02) return { x: px + dx * t, y: py + dy * t, t };
+            return null;
+        }
+
+        function drawPrismBench() {
+            const rect = prismCanvas.parentElement.getBoundingClientRect();
+            if (!rect.width) return;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const w = rect.width, h = rect.height;
+            prismCanvas.width = w * dpr;
+            prismCanvas.height = h * dpr;
+            pCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const med = opticalMedia[activeMedium];
+            const theta1Deg = Number(prismSlider.value);
+            const apexDeg = Number(prismApexSlider.value);
+            const theta1 = theta1Deg * Math.PI / 180;
+            const apexRad = apexDeg * Math.PI / 180;
+            const halfApex = apexRad / 2;
+
+            pCtx.fillStyle = '#0d0f12';
+            pCtx.fillRect(0, 0, w, h);
+            pCtx.strokeStyle = 'rgba(245, 241, 230, 0.05)';
+            pCtx.lineWidth = 1;
+            for (let x = 0; x < w; x += 22) { pCtx.beginPath(); pCtx.moveTo(x, 0); pCtx.lineTo(x, h); pCtx.stroke(); }
+            for (let y = 0; y < h; y += 22) { pCtx.beginPath(); pCtx.moveTo(0, y); pCtx.lineTo(w, y); pCtx.stroke(); }
+
+            const cx = w * 0.41, topY = h * 0.14, triH = h * 0.68;
+            const halfBase = triH * Math.tan(halfApex);
+            const top = { x: cx, y: topY }, left = { x: cx - halfBase, y: topY + triH }, right = { x: cx + halfBase, y: topY + triH };
+            const screenX = w - 26;
+
+            pCtx.fillStyle = 'rgba(245, 241, 230, 0.08)';
+            pCtx.fillRect(screenX, 16, 5, h - 32);
+            pCtx.strokeStyle = 'rgba(245, 241, 230, 0.25)';
+            pCtx.strokeRect(screenX, 16, 5, h - 32);
+
+            const entryX = top.x + (left.x - top.x) * 0.46;
+            const entryY = top.y + (left.y - top.y) * 0.46;
+            const leftInNormal = halfApex;
+            const inDir = leftInNormal - theta1;
+
+            pCtx.save();
+            pCtx.setLineDash([3, 3]);
+            pCtx.strokeStyle = 'rgba(245, 241, 230, 0.22)';
+            pCtx.lineWidth = 1;
+            pCtx.beginPath();
+            pCtx.moveTo(entryX - Math.cos(leftInNormal) * 30, entryY - Math.sin(leftInNormal) * 30);
+            pCtx.lineTo(entryX + Math.cos(leftInNormal) * 26, entryY + Math.sin(leftInNormal) * 26);
+            pCtx.stroke();
+            pCtx.restore();
+
+            const srcX = entryX - Math.cos(inDir) * 240;
+            const srcY = entryY - Math.sin(inDir) * 240;
+            pCtx.beginPath();
+            pCtx.moveTo(srcX, srcY);
+            pCtx.lineTo(entryX, entryY);
+            pCtx.strokeStyle = '#ffffff';
+            pCtx.lineWidth = 2.6;
+            pCtx.stroke();
+
+            const glassGrad = pCtx.createLinearGradient(left.x, top.y, right.x, right.y);
+            glassGrad.addColorStop(0, 'rgba(185, 224, 240, 0.18)');
+            glassGrad.addColorStop(0.5, 'rgba(135, 175, 195, 0.08)');
+            glassGrad.addColorStop(1, 'rgba(220, 238, 250, 0.14)');
+            pCtx.beginPath();
+            pCtx.moveTo(top.x, top.y);
+            pCtx.lineTo(right.x, right.y);
+            pCtx.lineTo(left.x, left.y);
+            pCtx.closePath();
+            pCtx.fillStyle = glassGrad;
+            pCtx.fill();
+            pCtx.strokeStyle = 'rgba(225, 240, 250, 0.62)';
+            pCtx.lineWidth = 1.5;
+            pCtx.stroke();
+
+            let redDev = null, vioDev = null, tirCount = 0, tirMarkerPt = null;
+
+            spectralBands.forEach((band, idx) => {
+                const um = band.nm / 1000;
+                const nLambda = med.A + med.B / (um * um);
+                const sinR1 = Math.max(-0.99, Math.min(0.99, Math.sin(theta1) / nLambda));
+                const r1 = Math.asin(sinR1);
+                const r2 = apexRad - r1;
+                const sinTheta2 = nLambda * Math.sin(r2);
+
+                const intAngle = leftInNormal - r1;
+                const dx = Math.cos(intAngle), dy = Math.sin(intAngle);
+
+                const hitRight = rayIntersectSegment(entryX, entryY, dx, dy, top.x, top.y, right.x, right.y);
+                const hitBase = hitRight ? null : rayIntersectSegment(entryX, entryY, dx, dy, left.x, left.y, right.x, right.y);
+                const exitPt = hitRight || hitBase;
+                if (!exitPt) return;
+
+                pCtx.beginPath();
+                pCtx.moveTo(entryX, entryY);
+                pCtx.lineTo(exitPt.x, exitPt.y);
+                pCtx.strokeStyle = band.color;
+                pCtx.globalAlpha = 0.48;
+                pCtx.lineWidth = 1.3;
+                pCtx.stroke();
+
+                if (hitRight && Math.abs(sinTheta2) < 0.999) {
+                    const theta2 = Math.asin(sinTheta2);
+                    const devDeg = (theta1 + theta2 - apexRad) * 180 / Math.PI;
+                    if (idx === 0) redDev = devDeg;
+                    if (idx === spectralBands.length - 1) vioDev = devDeg;
+
+                    const outAngle = -halfApex + theta2;
+                    const odx = Math.cos(outAngle), ody = Math.sin(outAngle);
+                    let endX = exitPt.x + odx * 320, endY = exitPt.y + ody * 320;
+                    if (odx > 0.05) {
+                        const tScreen = (screenX - exitPt.x) / odx;
+                        if (tScreen > 0) {
+                            const sy = exitPt.y + ody * tScreen;
+                            if (sy >= 16 && sy <= h - 16) {
+                                endX = screenX; endY = sy;
+                                pCtx.globalAlpha = 0.95;
+                                pCtx.fillStyle = band.color;
+                                pCtx.fillRect(screenX - 1, sy - 2, 7, 4);
+                            }
+                        }
+                    }
+                    pCtx.beginPath();
+                    pCtx.moveTo(exitPt.x, exitPt.y);
+                    pCtx.lineTo(endX, endY);
+                    pCtx.strokeStyle = band.color;
+                    pCtx.globalAlpha = 0.78;
+                    pCtx.lineWidth = 1.9;
+                    pCtx.stroke();
+                } else if (hitRight) {
+                    tirCount++;
+                    if (!tirMarkerPt) tirMarkerPt = exitPt;
+                    const rightInNormal = Math.PI - halfApex;
+                    const reflAngle = rightInNormal - r2;
+                    const rdx = Math.cos(reflAngle), rdy = Math.sin(reflAngle);
+                    const baseBounce = rayIntersectSegment(exitPt.x, exitPt.y, rdx, rdy, left.x, left.y, right.x, right.y);
+                    if (baseBounce) {
+                        pCtx.beginPath();
+                        pCtx.moveTo(exitPt.x, exitPt.y);
+                        pCtx.lineTo(baseBounce.x, baseBounce.y);
+                        pCtx.strokeStyle = band.color;
+                        pCtx.globalAlpha = 0.68;
+                        pCtx.lineWidth = 1.45;
+                        pCtx.stroke();
+
+                        pCtx.beginPath();
+                        pCtx.moveTo(baseBounce.x, baseBounce.y);
+                        pCtx.lineTo(baseBounce.x + rdx * 50, baseBounce.y + rdy * 50);
+                        pCtx.globalAlpha = 0.72;
+                        pCtx.lineWidth = 1.45;
+                        pCtx.stroke();
+                    }
+                }
+            });
+            pCtx.globalAlpha = 1;
+
+            if (tirMarkerPt) {
+                pCtx.fillStyle = '#f8cf1d';
+                pCtx.font = '700 9.5px "JetBrains Mono", monospace';
+                pCtx.fillText('TIR ↘', tirMarkerPt.x + 8, tirMarkerPt.y - 4);
+            }
+            pCtx.fillStyle = 'rgba(245,241,230,0.48)';
+            pCtx.font = '600 8.5px "JetBrains Mono", monospace';
+            pCtx.fillText('SCREEN', screenX - 24, 12);
+
+            prismReadout.textContent = `Material: ${med.name}`;
+            document.getElementById('prism-inc-val').textContent = `${theta1Deg}°`;
+            document.getElementById('prism-shape-val').textContent = `${apexDeg}°`;
+            document.getElementById('prism-red-dev').textContent = redDev !== null ? `${redDev.toFixed(1)}°` : 'TIR';
+            document.getElementById('prism-vio-dev').textContent = vioDev !== null ? `${vioDev.toFixed(1)}°` : 'TIR';
+
+            if (tirCount === 0 && redDev !== null && vioDev !== null) {
+                document.getElementById('prism-spread').textContent = `${Math.abs(vioDev - redDev).toFixed(1)}°`;
+                prismStatusBadge.textContent = 'LIVE SPECTRUM · DISPERSION';
+                prismStatusBadge.style.color = '#74cfa4';
+            } else if (tirCount < spectralBands.length) {
+                document.getElementById('prism-spread').textContent = 'Partial TIR';
+                prismStatusBadge.textContent = 'PARTIAL TIR · SHORT λ REFLECTED';
+                prismStatusBadge.style.color = '#f8cf1d';
+            } else {
+                document.getElementById('prism-spread').textContent = 'Full TIR';
+                prismStatusBadge.textContent = 'TIR · TOTAL INTERNAL REFLECTION';
+                prismStatusBadge.style.color = '#f8cf1d';
+            }
+        }
+
+        prismSlider.addEventListener('input', () => { drawPrismBench(); playSliderGlide(Number(prismSlider.value), 320, 660); });
+        prismApexSlider.addEventListener('input', () => { drawPrismBench(); playSliderGlide(Number(prismApexSlider.value), 260, 560); });
+        document.querySelectorAll('#prism-media [data-medium]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#prism-media [data-medium]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeMedium = btn.dataset.medium;
+                drawPrismBench();
+            });
+        });
+        drawPrismBench();
+
+        /* ==========================================================================
+           7. TRUE ON-DEMAND ECG OSCILLOSCOPE (ZERO IDLE rAF WHEN OFFSCREEN)
+           ========================================================================== */
+        const ecgCanvas = document.getElementById('ecg-canvas');
+        const ecgCtx = ecgCanvas.getContext('2d');
+        const ecgStatus = document.getElementById('ecg-status');
+        let ecgBpm = 72, ecgW = 0, ecgH = 0, ecgX = 0, ecgPrevY = 110, ecgPhase = 0;
+        let lastEcgTime = performance.now(), ecgVisible = false, ecgRafId = null;
+
+        function drawEcgGrid() {
+            ecgCtx.fillStyle = '#0d0f12';
+            ecgCtx.fillRect(0, 0, ecgW, ecgH);
+            ecgCtx.strokeStyle = 'rgba(217, 38, 28, 0.14)';
+            ecgCtx.lineWidth = 1;
+            for (let x = 0; x < ecgW; x += 22) { ecgCtx.beginPath(); ecgCtx.moveTo(x, 0); ecgCtx.lineTo(x, ecgH); ecgCtx.stroke(); }
+            for (let y = 0; y < ecgH; y += 22) { ecgCtx.beginPath(); ecgCtx.moveTo(0, y); ecgCtx.lineTo(ecgW, y); ecgCtx.stroke(); }
+        }
+
+        function resizeEcgCanvas() {
+            const rect = ecgCanvas.parentElement.getBoundingClientRect();
+            if (!rect.width) return;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            ecgW = rect.width; ecgH = rect.height;
+            ecgCanvas.width = ecgW * dpr; ecgCanvas.height = ecgH * dpr;
+            ecgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            ecgX = 0; ecgPrevY = ecgH * 0.6;
+            drawEcgGrid();
+        }
+
+        function ecgWave(p) {
+            const g = (x, mu, sig, amp) => amp * Math.exp(-0.5 * Math.pow((x - mu) / sig, 2));
+            return g(p, 0.16, 0.028, 0.14) + g(p, 0.275, 0.008, -0.14) + g(p, 0.30, 0.011, 1.0) + g(p, 0.328, 0.010, -0.26) + g(p, 0.54, 0.048, 0.25);
+        }
+
+        function animateEcg(now) {
+            if (!ecgVisible || !portalUnlocked || document.hidden) {
+                ecgRafId = null;
+                return;
+            }
+            const dt = Math.min(0.05, (now - lastEcgTime) / 1000);
+            lastEcgTime = now;
+            if (ecgW > 0) {
+                const sweepSpeed = 120, steps = 6, stepDt = dt / steps, bps = ecgBpm / 60;
+                for (let s = 0; s < steps; s++) {
+                    const nextX = ecgX + sweepSpeed * stepDt;
+                    ecgPhase = (ecgPhase + bps * stepDt) % 1;
+                    const y = ecgH * 0.6 - ecgWave(ecgPhase) * (ecgH * 0.38);
+                    const eraseW = 20;
+                    ecgCtx.fillStyle = '#0d0f12';
+                    ecgCtx.fillRect(nextX + 1, 0, eraseW, ecgH);
+                    ecgCtx.strokeStyle = 'rgba(217, 38, 28, 0.14)';
+                    ecgCtx.lineWidth = 1;
+                    const sgx = Math.ceil((nextX + 1) / 22) * 22;
+                    for (let gx = sgx; gx < nextX + 1 + eraseW; gx += 22) { ecgCtx.beginPath(); ecgCtx.moveTo(gx, 0); ecgCtx.lineTo(gx, ecgH); ecgCtx.stroke(); }
+                    for (let gy = 0; gy < ecgH; gy += 22) { ecgCtx.beginPath(); ecgCtx.moveTo(nextX + 1, gy); ecgCtx.lineTo(nextX + 1 + eraseW, gy); ecgCtx.stroke(); }
+                    if (nextX < ecgW) {
+                        ecgCtx.beginPath();
+                        ecgCtx.moveTo(ecgX, ecgPrevY);
+                        ecgCtx.lineTo(nextX, y);
+                        ecgCtx.strokeStyle = '#ff4b40';
+                        ecgCtx.lineWidth = 2.2;
+                        ecgCtx.stroke();
+                        ecgX = nextX;
+                    } else ecgX = 0;
+                    ecgPrevY = y;
+                }
+            }
+            ecgRafId = requestAnimationFrame(animateEcg);
+        }
+
+        function syncEcgLoopState() {
+            if (ecgVisible && portalUnlocked && !document.hidden) {
+                if (!ecgW) resizeEcgCanvas();
+                if (!ecgRafId) {
+                    lastEcgTime = performance.now();
+                    ecgRafId = requestAnimationFrame(animateEcg);
+                }
+            } else if (ecgRafId) {
+                cancelAnimationFrame(ecgRafId);
+                ecgRafId = null;
+            }
+        }
+
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(entries => {
+                ecgVisible = entries[0].isIntersecting;
+                syncEcgLoopState();
+            }, { rootMargin: '100px' }).observe(ecgCanvas);
+        } else {
+            ecgVisible = true;
+        }
+        document.addEventListener('visibilitychange', syncEcgLoopState);
+        resizeEcgCanvas();
+
+        document.querySelectorAll('#ecg-modes [data-bpm]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#ecg-modes [data-bpm]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                ecgBpm = Number(btn.dataset.bpm);
+                const sv = Number(btn.dataset.sv);
+                ecgStatus.textContent = `Lead II · ${ecgBpm} BPM (${btn.dataset.mode})`;
+                document.getElementById('ecg-badge').textContent = `LEAD II · ${ecgBpm} BPM · SINUS RHYTHM`;
+                document.getElementById('ecg-hr').textContent = `${ecgBpm} BPM`;
+                document.getElementById('ecg-rr').textContent = `${Math.round(60000 / ecgBpm)} ms`;
+                document.getElementById('ecg-co').textContent = `${((ecgBpm * sv) / 1000).toFixed(1)} L/min`;
+            });
+        });
+
+        /* ==========================================================================
+           8. QUICK-FIRE BIOLOGY & PHYSICS QUIZ
+           ========================================================================== */
+        const fullQuestionBank = [
+            { q: 'Which organelle is responsible for generating ATP through cellular respiration?', options: ['Ribosome', 'Mitochondria', 'Golgi Apparatus', 'Lysosome'], answer: 1, fact: 'Mitochondria serve as the primary sites of ATP synthesis in eukaryotic cells.' },
+            { q: 'Which type of lens is used to converge light in a basic functional optical microscope?', options: ['Convex Lens', 'Concave Lens', 'Plane Mirror', 'Cylindrical Lens'], answer: 0, fact: 'Convex (converging) lenses bend light rays inward to produce a magnified image.' },
+            { q: 'Which nitrogenous base replaces Thymine (T) during RNA transcription?', options: ['Adenine (A)', 'Cytosine (C)', 'Uracil (U)', 'Guanine (G)'], answer: 2, fact: 'In RNA, Adenine pairs with Uracil (U) rather than Thymine.' },
+            { q: 'When white light passes through a glass prism, which color undergoes the greatest deviation?', options: ['Red', 'Yellow', 'Green', 'Violet'], answer: 3, fact: 'Violet light has the shortest wavelength in the visible spectrum and refracts the most.' },
+            { q: 'Which region of the human brain coordinates voluntary movement, posture, and balance?', options: ['Cerebellum', 'Medulla Oblongata', 'Thalamus', 'Hypothalamus'], answer: 0, fact: 'The cerebellum fine-tunes motor activity, posture, and physical equilibrium.' },
+            { q: 'What is the SI unit of electric current?', options: ['Volt', 'Ohm', 'Ampere', 'Watt'], answer: 2, fact: 'Electric current is measured in Amperes (A).' },
+            { q: 'Which blood vessels transport oxygenated blood away from the heart to the systemic circulation?', options: ['Veins', 'Arteries', 'Venules', 'Lymph Vessels'], answer: 1, fact: 'Arteries carry oxygenated blood away from the heart under high pressure.' },
+            { q: 'Which optical phenomenon demonstrates that light waves are transverse in nature?', options: ['Reflection', 'Refraction', 'Polarization', 'Diffraction'], answer: 2, fact: 'Only transverse waves can undergo polarization.' },
+            { q: 'What is the microscopic structural and functional filtration unit of the human kidney?', options: ['Neuron', 'Nephron', 'Alveolus', 'Sarcomere'], answer: 1, fact: 'Each human kidney contains approximately one million filtering nephrons.' },
+            { q: 'Which plant hormone regulates phototropism by promoting cell elongation on the shaded side of a shoot?', options: ['Auxin', 'Abscisic Acid', 'Ethylene', 'Cytokinin'], answer: 0, fact: 'Auxin accumulates on the shaded side, stimulating cell elongation toward light.' }
+        ];
+
+        function pickRandomQuizSet() { return [...fullQuestionBank].sort(() => Math.random() - 0.5).slice(0, 5); }
+        let quizQuestions = pickRandomQuizSet(), qIndex = 0, qScore = 0, qAnswered = false;
+        const qProgressEl = document.getElementById('quiz-progress');
+        const qScoreEl = document.getElementById('quiz-score');
+        const qQuestionEl = document.getElementById('quiz-question');
+        const qOptionsEl = document.getElementById('quiz-options');
+        const qFeedbackEl = document.getElementById('quiz-feedback');
+        const qNextBtn = document.getElementById('quiz-next-btn');
+
+        function renderQuizQuestion() {
+            qAnswered = false;
+            qNextBtn.style.display = 'none';
+            const item = quizQuestions[qIndex];
+            qProgressEl.textContent = `Question ${qIndex + 1} of ${quizQuestions.length}`;
+            qScoreEl.textContent = `Score: ${qScore} / ${quizQuestions.length}`;
+            qQuestionEl.textContent = `${qIndex + 1}. ${item.q}`;
+            qFeedbackEl.textContent = 'Select an answer above to continue.';
+            qFeedbackEl.style.color = '';
+            qOptionsEl.innerHTML = '';
+            item.options.forEach((optText, i) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'quiz-opt';
+                btn.setAttribute('data-custom-sound', 'true');
+                btn.textContent = optText;
+                btn.addEventListener('click', () => handleQuizChoice(i, btn));
+                qOptionsEl.appendChild(btn);
+            });
+        }
+
+        function handleQuizChoice(selectedIndex, clickedBtn) {
+            if (qAnswered) return;
+            qAnswered = true;
+            const item = quizQuestions[qIndex];
+            const allBtns = [...qOptionsEl.children];
+            allBtns.forEach(b => b.disabled = true);
+            if (selectedIndex === item.answer) {
+                qScore++;
+                clickedBtn.classList.add('correct');
+                qFeedbackEl.style.color = '#1e7e4f';
+                qFeedbackEl.textContent = `Correct — ${item.fact}`;
+                playTone(587.33, 'triangle', 0.12, 0.11);
+                setTimeout(() => playTone(880, 'triangle', 0.18, 0.12), 75);
+            } else {
+                clickedBtn.classList.add('wrong');
+                allBtns[item.answer].classList.add('correct');
+                qFeedbackEl.style.color = '#d9261c';
+                qFeedbackEl.textContent = `Incorrect — the right answer is ${item.options[item.answer]}. ${item.fact}`;
+                playTone(195, 'sawtooth', 0.15, 0.085, 135);
+            }
+            qScoreEl.textContent = `Score: ${qScore} / ${quizQuestions.length}`;
+            qNextBtn.textContent = qIndex < quizQuestions.length - 1 ? 'Next Question →' : 'View Final Score';
+            qNextBtn.style.display = 'inline-block';
+        }
+
+        qNextBtn.addEventListener('click', () => {
+            if (qIndex < quizQuestions.length - 1) { qIndex++; renderQuizQuestion(); }
+            else if (qNextBtn.dataset.done === 'true') { quizQuestions = pickRandomQuizSet(); qIndex = 0; qScore = 0; qNextBtn.dataset.done = 'false'; renderQuizQuestion(); }
+            else {
+                qNextBtn.dataset.done = 'true';
+                qProgressEl.textContent = 'Quiz Complete';
+                qQuestionEl.textContent = qScore === 5 ? 'Outstanding — you achieved a perfect 5/5 in Biology and Physics.' : qScore >= 3 ? `Well done — you scored ${qScore}/5.` : `You scored ${qScore}/5 — thank you for taking the challenge.`;
+                qOptionsEl.innerHTML = '';
+                qFeedbackEl.style.color = '';
+                qFeedbackEl.textContent = 'Select Play Again for a new set of five questions.';
+                qNextBtn.textContent = 'Play Again ↻';
+                playSuccessFlourish();
+            }
+            cacheSectionOffsets();
+        });
+        renderQuizQuestion();
+
+        /* ==========================================================================
+           9. REALISTIC CARDBOARD OPTICAL MICROSCOPE
+           ========================================================================== */
+        const slideData = {
+            onion: {
+                title: 'Onion Epidermal Cells',
+                desc: 'Rectangular cellulose cell walls stained with iodine, exposing prominent nuclei. Optimal focal plane sits near 68 mm.',
+                optimal: 68,
+                svg: `<g stroke="#74cfa4" stroke-width="1.4" fill="rgba(116,207,164,0.08)"><rect x="4" y="6" width="38" height="22" rx="2"/><circle cx="16" cy="17" r="3.4" fill="#f8cf1d"/><rect x="42" y="6" width="40" height="22" rx="2"/><circle cx="64" cy="17" r="3.2" fill="#f8cf1d"/><rect x="82" y="6" width="34" height="22" rx="2"/><circle cx="96" cy="17" r="3.1" fill="#f8cf1d"/><rect x="-4" y="28" width="34" height="24" rx="2"/><circle cx="14" cy="40" r="3.4" fill="#f8cf1d"/><rect x="30" y="28" width="44" height="24" rx="2"/><circle cx="54" cy="40" r="3.6" fill="#f8cf1d"/><rect x="74" y="28" width="46" height="24" rx="2"/><circle cx="92" cy="40" r="3.2" fill="#f8cf1d"/><rect x="8" y="52" width="42" height="24" rx="2"/><circle cx="28" cy="64" r="3.5" fill="#f8cf1d"/><rect x="50" y="52" width="38" height="24" rx="2"/><circle cx="71" cy="64" r="3.3" fill="#f8cf1d"/><rect x="88" y="52" width="34" height="24" rx="2"/><circle cx="104" cy="64" r="3.2" fill="#f8cf1d"/><rect x="0" y="76" width="38" height="26" rx="2"/><circle cx="19" cy="89" r="3.4" fill="#f8cf1d"/><rect x="38" y="76" width="44" height="26" rx="2"/><circle cx="60" cy="89" r="3.5" fill="#f8cf1d"/><rect x="82" y="76" width="38" height="26" rx="2"/><circle cx="98" cy="89" r="3.2" fill="#f8cf1d"/></g>`
+            },
+            stomata: {
+                title: 'Leaf Stomata & Guard Cells',
+                desc: 'Paired kidney-shaped guard cells containing chloroplasts, regulating stomatal pores for gas exchange. Optimal focal plane sits near 48 mm.',
+                optimal: 48,
+                svg: `<g stroke="#74cfa4" stroke-width="1.3" fill="rgba(116,207,164,0.12)"><path d="M10,20 Q35,8 55,26 T95,22 T116,48" fill="none" opacity="0.35"/><path d="M8,74 Q42,60 66,80 T112,72" fill="none" opacity="0.35"/><g transform="translate(34,36)"><ellipse cx="0" cy="0" rx="14" ry="9"/><ellipse cx="0" cy="0" rx="3.5" ry="6.5" fill="#060809"/><circle cx="-8" cy="-2" r="1.6" fill="#f8cf1d"/><circle cx="8" cy="2" r="1.6" fill="#f8cf1d"/></g><g transform="translate(82,46) rotate(22)"><ellipse cx="0" cy="0" rx="14" ry="9"/><ellipse cx="0" cy="0" rx="3.5" ry="6.5" fill="#060809"/><circle cx="-7" cy="2" r="1.6" fill="#f8cf1d"/><circle cx="7" cy="-2" r="1.6" fill="#f8cf1d"/></g><g transform="translate(54,84) rotate(-14)"><ellipse cx="0" cy="0" rx="15" ry="9.5"/><ellipse cx="0" cy="0" rx="4" ry="7" fill="#060809"/><circle cx="-8" cy="-2" r="1.6" fill="#f8cf1d"/><circle cx="8" cy="1" r="1.6" fill="#f8cf1d"/></g></g>`
+            },
+            pond: {
+                title: 'Pond Water (Paramecium)',
+                desc: 'Motile unicellular ciliates suspended in a wet mount, showing nuclei and contractile vacuoles. Optimal focal plane sits near 78 mm.',
+                optimal: 78,
+                svg: `<g class="swim-protozoa" stroke="#6aa6ff" stroke-width="1.4" fill="rgba(106,166,255,0.16)"><g transform="translate(46,44) rotate(-24)"><ellipse cx="0" cy="0" rx="24" ry="10"/><circle cx="-6" cy="-1" r="4" fill="#f8cf1d" stroke="none"/><circle cx="9" cy="2" r="2.6" fill="none" stroke="#74cfa4"/><circle cx="-15" cy="1" r="2.2" fill="none" stroke="#74cfa4"/></g><g transform="translate(76,82) rotate(18)"><ellipse cx="0" cy="0" rx="19" ry="8"/><circle cx="-3" cy="0" r="3.2" fill="#f8cf1d" stroke="none"/><circle cx="8" cy="-1" r="2.2" fill="none" stroke="#74cfa4"/></g><circle cx="24" cy="84" r="2.5" fill="rgba(116,207,164,0.4)" stroke="none"/><circle cx="92" cy="28" r="3" fill="rgba(116,207,164,0.35)" stroke="none"/></g>`
+            }
+        };
+
+        let activeSlide = 'onion', activeZoom = 1, panX = 0, panY = 0, draggingStage = false, dragStartX = 0, dragStartY = 0;
+        const eyepieceHousing = document.getElementById('eyepiece-housing');
+        const eyepieceStage = document.getElementById('eyepiece-stage');
+        const specimenSvg = document.getElementById('specimen-svg');
+        const focusSlider = document.getElementById('focus-slider');
+        const lightSlider = document.getElementById('light-slider');
+
+        function updateMicroscopeView(playTick = false) {
+            const info = slideData[activeSlide];
+            document.getElementById('micro-slide-title').textContent = info.title;
+            document.getElementById('micro-slide-desc').textContent = info.desc;
+            const fv = Number(focusSlider.value), lv = Number(lightSlider.value);
+            const dist = Math.abs(fv - info.optimal);
+            const blurPx = dist <= 3 ? 0 : (dist - 3) * 0.24;
+            eyepieceStage.style.transform = `translate(${panX}px, ${panY}px) scale(${activeZoom})`;
+            eyepieceStage.style.filter = `blur(${blurPx.toFixed(2)}px) brightness(${(lv / 100).toFixed(2)})`;
+            document.getElementById('focus-val-label').textContent = `${fv.toFixed(1)} mm`;
+            document.getElementById('light-val-label').textContent = `${lv}%`;
+            document.getElementById('micro-u').textContent = `${(-(15.2 + fv / 22)).toFixed(1)} mm`;
+            document.getElementById('micro-blur').textContent = `${blurPx.toFixed(1)} px`;
+
+            const st = document.getElementById('micro-focus-status');
+            if (blurPx === 0) {
+                st.textContent = 'SHARP FOCUS ✓'; st.style.color = '#1e7e4f';
+                if (playTick && fv === info.optimal) playTone(880, 'triangle', 0.12, 0.11);
+            } else {
+                st.textContent = 'OUT OF FOCUS'; st.style.color = '#d9261c';
+                if (playTick) playSliderGlide(fv, 260, 520);
+            }
+        }
+        function loadSlide(key) { activeSlide = key; specimenSvg.innerHTML = slideData[key].svg; updateMicroscopeView(false); }
+        document.querySelectorAll('#slide-controls [data-slide]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#slide-controls [data-slide]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active'); loadSlide(btn.dataset.slide);
+            });
+        });
+        document.querySelectorAll('#zoom-controls [data-zoom]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#zoom-controls [data-zoom]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active'); activeZoom = Number(btn.dataset.zoom); updateMicroscopeView(false);
+            });
+        });
+        document.getElementById('recenter-btn').addEventListener('click', () => { panX = 0; panY = 0; updateMicroscopeView(false); });
+        focusSlider.addEventListener('input', () => updateMicroscopeView(true));
+        lightSlider.addEventListener('input', () => updateMicroscopeView(false));
+        eyepieceHousing.addEventListener('pointerdown', e => { draggingStage = true; dragStartX = e.clientX - panX; dragStartY = e.clientY - panY; eyepieceHousing.setPointerCapture(e.pointerId); });
+        eyepieceHousing.addEventListener('pointermove', e => { if (!draggingStage) return; panX = Math.max(-60, Math.min(60, e.clientX - dragStartX)); panY = Math.max(-60, Math.min(60, e.clientY - dragStartY)); updateMicroscopeView(false); });
+        eyepieceHousing.addEventListener('pointerup', () => { draggingStage = false; });
+        loadSlide('onion');
+
+        /* ==========================================================================
+           10. OTHER STUDENT WIDGETS (TYPEWRITER, TEA, ARM FLEX, HORMONES, BRAIN, POLL)
+           ========================================================================== */
+        const phrases = [
+            'Exploring Biology & Physics',
+            'Preparing for NEET 2027 · Open to Research',
+            'Interested in Medicine & Healthcare Tech',
+            'School Prefect · Class of 2027'
+        ];
+        let pIdx = 0;
+        setInterval(() => {
+            if (!document.hidden && portalUnlocked) {
+                document.getElementById('typewriter').textContent = phrases[++pIdx % phrases.length];
+            }
+        }, 3500);
+
+        let teaCups = 3;
+        const teaBtn = document.getElementById('tea-btn');
+        teaBtn.setAttribute('data-custom-sound', 'true');
+        teaBtn.addEventListener('click', () => {
+            teaCups = (teaCups % 7) + 1;
+            playTone(340 + teaCups * 42, 'sine', 0.11, 0.12, 560 + teaCups * 42);
+            const msgs = [
+                '1 Cup of Tea ☕ (Morning start)',
+                '2 Cups of Tea ☕ (Afternoon focus)',
+                '3 Cups of Tea ☕ (Daily optimum)',
+                '4 Cups of Tea ☕ (Evening revision)',
+                '5 Cups of Tea ☕ (Physics problem-solving)',
+                '6 Cups of Tea ☕ (Exam preparation)',
+                '7 Cups of Tea ☕ (Maximum study fuel)'
+            ];
+            document.getElementById('tea-count-title').textContent = msgs[teaCups - 1];
+        });
+
+        const armSlider = document.getElementById('arm-slider');
+        armSlider.addEventListener('input', () => {
+            const val = Number(armSlider.value);
+            document.getElementById('forearm-group').setAttribute('transform', `rotate(${(-15 - ((val - 10) * 0.95)).toFixed(1)} 80 55)`);
+            document.getElementById('bicep-svg').setAttribute('ry', (6 + ((val - 10) / 90) * 9).toFixed(1));
+            document.getElementById('tricep-svg').setAttribute('ry', (6 - ((val - 10) / 90) * 2.5).toFixed(1));
+            playSliderGlide(val, 220, 440);
+            document.getElementById('arm-status').textContent = `Flexion: ${val}%`;
+            document.getElementById('muscle-detail').textContent = val > 60 ? 'Bicep: Contracted · Tricep: Relaxed' : 'Bicep: Relaxed · Tricep: Extended';
+        });
+
+        let snackBusy = false;
+        document.getElementById('snack-btn').addEventListener('click', () => {
+            if (snackBusy) return;
+            snackBusy = true;
+            const lbl = document.getElementById('snack-label');
+            const bar = document.getElementById('snack-bar');
+            lbl.textContent = 'Glucose Elevated → Insulin Secreted...';
+            bar.style.transform = 'scaleX(0.92)';
+            setTimeout(() => {
+                lbl.textContent = 'Cellular Glucose Uptake in Progress...';
+                bar.style.transform = 'scaleX(0.65)';
+                playTone(460, 'triangle', 0.09, 0.09);
+            }, 800);
+            setTimeout(() => {
+                lbl.textContent = 'Blood Glucose: 90 mg/dL (Homeostasis ✓)';
+                bar.style.transform = 'scaleX(0.5)';
+                playTone(620, 'triangle', 0.12, 0.11);
+                snackBusy = false;
+            }, 1700);
+        });
+
+        let brainLvl = 1;
+        document.getElementById('brain-btn').addEventListener('click', () => {
+            brainLvl = (brainLvl % 5) + 1;
+            playTone(392 + brainLvl * 74, 'triangle', 0.13, 0.11);
+            const wire = document.getElementById('brain-wire');
+            wire.style.transform = `scaleY(${brainLvl * 1.1})`;
+            wire.style.opacity = String(0.35 + brainLvl * 0.13);
+            document.getElementById('brain-label').textContent = brainLvl === 5
+                ? 'Synaptic Strength: Long-Term Potentiation (Level 5 ★)'
+                : `Synaptic Strength: Reinforced (Level ${brainLvl})`;
+        });
+
+        /* Visitor Feedback Poll — Clean Selection & Quote Reply (Zero Float-Up Badge) */
+        const pollReplyEl = document.getElementById('poll-reply');
+        document.querySelectorAll('#poll-grid .poll-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#poll-grid .poll-btn').forEach(b => b.classList.remove('picked'));
+                btn.classList.add('picked');
+                pollReplyEl.textContent = '“' + btn.dataset.reply + '” — Shaswat';
+                pollReplyEl.classList.add('has-reply');
+            });
+        });
+    </script>
+</body>
+</html>
